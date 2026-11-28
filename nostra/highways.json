@@ -1322,6 +1322,12 @@
             "z": -9127,
             "id": 70,
             "lines": {
+                "TNIH": {
+                    "Siberia Main": [
+                        "",
+                        "West branch"
+                    ]
+                },
                 "PPI": {
                     "A4": [
                         "",
@@ -2222,7 +2228,7 @@
                 "TNIH": {
                     "Sakha Main": [
                         "",
-                        "Main line"
+                        "Main line to Lensk branch"
                     ]
                 }
             }
@@ -2236,7 +2242,7 @@
                 "TNIH": {
                     "Sakha Main": [
                         "",
-                        "Main line"
+                        "Main line to Lensk branch"
                     ]
                 }
             }
@@ -2572,6 +2578,12 @@
             "lines": {
                 "TNIH": {
                     "Karafuto": [
+                        "",
+                        "Main line"
+                    ]
+                },
+                "SATC": {
+                    "Tibet": [
                         "",
                         "Main line"
                     ]
@@ -5540,7 +5552,7 @@
                 "SATC": {
                     "Maldives": [
                         "",
-                        "Agatti branch"
+                        "Main line to Agatti branch"
                     ]
                 }
             }
@@ -6532,7 +6544,7 @@
                 "Florida": {
                     "Miami-Montego Bay": [
                         "",
-                        "Main line to North Normans Cay branch"
+                        "North Normans Cay branch"
                     ]
                 }
             }
@@ -9869,7 +9881,7 @@
                 "Amtrak": {
                     "Atlantic": [
                         "",
-                        "Eastbound to Westbound tubes"
+                        "Westbound Tube to Eastbound Tube"
                     ],
                     "Borealis": [
                         "",
@@ -9888,7 +9900,7 @@
                 "Amtrak": {
                     "Atlantic": [
                         "",
-                        "Eastbound Tube to Westbound Tube"
+                        "Westbound Tube to Eastbound Tube"
                     ],
                     "Columbia": [
                         "",
@@ -9919,7 +9931,7 @@
                 "Amtrak": {
                     "Atlantic": [
                         "",
-                        "Eastbound Tube to Westbound Tube"
+                        "Westbound Tube to Eastbound Tube"
                     ],
                     "City of New Orleans": [
                         "",
@@ -9950,7 +9962,7 @@
                 "Amtrak": {
                     "Atlantic": [
                         "",
-                        "Eastbound Tube to Westbound Tube"
+                        "Westbound Tube to Eastbound Tube"
                     ],
                     "Cardinal": [
                         "",
@@ -9981,7 +9993,7 @@
                 "Amtrak": {
                     "Atlantic": [
                         "",
-                        "Eastbound Tube to Westbound Tube"
+                        "Westbound Tube to Eastbound Tube"
                     ],
                     "Wolverine": [
                         "",
@@ -10011,7 +10023,7 @@
                 "Amtrak": {
                     "Atlantic": [
                         "",
-                        "Eastbound Tube to Westbound Tube"
+                        "Westbound Tube to Eastbound Tube"
                     ]
                 }
             }
@@ -10038,7 +10050,7 @@
                 "Amtrak": {
                     "Atlantic": [
                         "",
-                        "Eastbound Tube to Westbound Tube"
+                        "Westbound Tube to Eastbound Tube"
                     ],
                     "Gotham": [
                         "",
@@ -10183,7 +10195,7 @@
                 "Amtrak": {
                     "Atlantic": [
                         "",
-                        "Eastbound Tube to Westbound Tube"
+                        "Westbound Tube to Eastbound Tube"
                     ],
                     "Cape Codder": [
                         "",
@@ -10385,7 +10397,7 @@
                 "Amtrak": {
                     "City of New Orleans": [
                         "",
-                        "Northbound Tube to Southbound Tube"
+                        "Southbound Tube to Northbound Tube"
                     ],
                     "Vandalia": [
                         "",
@@ -10404,7 +10416,7 @@
                 "Amtrak": {
                     "City of New Orleans": [
                         "",
-                        "Northbound Tube to Southbound Tube"
+                        "Southbound Tube to Northbound Tube"
                     ],
                     "Yartville": [
                         "",
@@ -10423,7 +10435,7 @@
                 "Amtrak": {
                     "City of New Orleans": [
                         "",
-                        "Northbound Disc to Southbound Disc"
+                        "Southbound Disc to Northbound Disc"
                     ],
                     "Yartville": [
                         "",
@@ -10442,7 +10454,7 @@
                 "Amtrak": {
                     "City of New Orleans": [
                         "",
-                        "Northbound Disc and Southbound Disc"
+                        "Southbound Disc to Northbound Disc"
                     ],
                     "Volunteer": [
                         "",
@@ -10461,7 +10473,7 @@
                 "Amtrak": {
                     "City of New Orleans": [
                         "",
-                        "Northbound Disc and Southbound Disc"
+                        "Southbound Disc to Northbound Disc"
                     ],
                     "Volunteer": [
                         "",
@@ -13000,7 +13012,7 @@
                 "China": {
                     "Baoji-Zhumadian": [
                         "",
-                        "Main line"
+                        "Main line to South Baoji branch"
                     ],
                     "Baoji-Guiyang": [
                         "",
@@ -13077,7 +13089,7 @@
                 "China": {
                     "Baoji-Zhumadian": [
                         "",
-                        "Main line to Bilibili branch to Changan branch"
+                        "Main line and Bilibili branch and Changan branch"
                     ]
                 }
             }
@@ -13828,7 +13840,7 @@
                 "China": {
                     "Guiyang-Guilin Lower": [
                         "",
-                        "Main line"
+                        "Main line to Hunan Bypass"
                     ]
                 }
             }
@@ -15429,7 +15441,7 @@
                 "Intercontinental": {
                     "Thailand": [
                         "",
-                        "Main line"
+                        "Main line to Yangon branch"
                     ]
                 }
             }
@@ -16320,8 +16332,7 @@
                 "NZ Ministry of Infrastructure": {
                     "NZ North-South Main (Y7)": [
                         "",
-                        "Main line",
-                        "New Plymouth branch"
+                        "Main line to New Plymouth branch"
                     ]
                 }
             }
@@ -16336,9 +16347,7 @@
                 "NZ Ministry of Infrastructure": {
                     "NZ North-South Main (Y7)": [
                         "",
-                        "Main line",
-                        "Napier branch",
-                        "Wanganui ramp"
+                        "Main line and Napier branch and Wanganui ramp"
                     ]
                 }
             }
@@ -16645,8 +16654,7 @@
                 "NZ Ministry of Infrastructure": {
                     "World Border": [
                         "",
-                        "Main line",
-                        "Auckland View ramp"
+                        "Main line to Auckland View ramp"
                     ]
                 }
             }
@@ -16727,8 +16735,7 @@
                 "NZ Ministry of Infrastructure": {
                     "Auckland Circle": [
                         "",
-                        "Main line",
-                        "Octogon ramp"
+                        "Main line to Octogon ramp"
                     ],
                     "Blazerwood": [
                         "",
@@ -16747,8 +16754,7 @@
                 "NZ Ministry of Infrastructure": {
                     "South Pacific Link": [
                         "",
-                        "Main line",
-                        "Yordle Land Ramp"
+                        "Main line to Yordle Land Ramp"
                     ]
                 }
             }
@@ -19965,7 +19971,7 @@
                 "CSSS": {
                     "Black Sea": [
                         "",
-                        "Main line"
+                        "Main line to Anapa branch"
                     ]
                 }
             }
@@ -21015,35 +21021,15 @@
             "name": "West border",
             "x": -64512,
             "z": -17731.5,
-            "lines": {
-                "TNIH": {
-                    "Siberia Main": [
-                        "",
-                        "West branch"
-                    ]
-                }
-            },
-            "id": 1232
+            "lines": {},
+            "id": 1231
         },
         {
             "name": "Versailles JCT",
             "type": "jct",
             "x": 280,
             "z": -10856,
-            "lines": {
-                "NL": {
-                    "Netherlands-France by Vy": [
-                        "",
-                        "Main line"
-                    ]
-                },
-                "SNCF": {
-                    "France-Spain by Vy": [
-                        "",
-                        "Main line"
-                    ]
-                }
-            },
+            "lines": {},
             "areas": [
                 [
                     [
@@ -21056,13 +21042,13 @@
                     ]
                 ]
             ],
-            "id": 1233
+            "id": 1232
         },
         {
             "name": "Ninjago, Woke Bay",
             "x": -29463,
             "z": -9617,
-            "id": 1234,
+            "id": 1233,
             "lines": {
                 "Amtrak": {
                     "Woke": [
@@ -21075,15 +21061,11 @@
         {
             "name": "Woke JCT",
             "type": "jct",
-            "id": 1235,
+            "id": 1234,
             "x": -29720,
             "z": -9617,
             "lines": {
                 "Amtrak": {
-                    "Wolverine": [
-                        "",
-                        "Main line"
-                    ],
                     "Woke": [
                         "",
                         "Main line"
@@ -21093,7 +21075,7 @@
         },
         {
             "name": "Mackinaw City, MI",
-            "id": 1236,
+            "id": 1235,
             "x": -30387,
             "z": -9617,
             "lines": {
@@ -21108,7 +21090,7 @@
         {
             "name": "Mackinaw JCT",
             "type": "jct",
-            "id": 1237,
+            "id": 1236,
             "x": -30484,
             "z": -9617,
             "lines": {
@@ -21123,7 +21105,7 @@
         {
             "name": "Montargent JCT",
             "type": "jct",
-            "id": 1238,
+            "id": 1237,
             "x": -30841,
             "z": -9617,
             "lines": {
@@ -21137,7 +21119,7 @@
         },
         {
             "name": "White Fish Point, America",
-            "id": 1239,
+            "id": 1238,
             "x": -30484,
             "z": -10073,
             "lines": {
@@ -21152,7 +21134,7 @@
         {
             "name": "Nullville JCT",
             "type": "jct",
-            "id": 1240,
+            "id": 1239,
             "x": -31663,
             "z": -6408,
             "lines": {
@@ -21160,17 +21142,13 @@
                     "Nullville": [
                         "",
                         ""
-                    ],
-                    "City of New Orleans": [
-                        "",
-                        "Nohrtbound to Southbound Tube"
                     ]
                 }
             }
         },
         {
             "name": "Nullville, IN, Chicagoland",
-            "id": 1241,
+            "id": 1240,
             "x": -31346,
             "z": -6408,
             "lines": {
@@ -22137,7 +22115,7 @@
                             122,
                             [
                                 123,
-                                "Yarika branch"
+                                "Sebyan branch"
                             ],
                             [
                                 124,
@@ -22152,8 +22130,14 @@
                                 127,
                                 "Lensk branch"
                             ],
-                            128,
-                            129,
+                            [
+                                128,
+                                "Lensk branch"
+                            ],
+                            [
+                                129,
+                                "Lensk branch"
+                            ],
                             130,
                             131,
                             132,
@@ -22303,12 +22287,18 @@
                                 124,
                                 "Main line"
                             ],
-                            128,
+                            [
+                                128,
+                                "Main line"
+                            ],
                             [
                                 142,
                                 "Fort St Svetlana branch"
                             ],
-                            129
+                            [
+                                129,
+                                "Main line"
+                            ]
                         ]
                     },
                     "Fort St Svetlana branch": {
@@ -22667,7 +22657,7 @@
                             180,
                             [
                                 172,
-                                "Main line"
+                                "Northern section"
                             ]
                         ]
                     },
@@ -22685,7 +22675,7 @@
                         "stations": [
                             [
                                 176,
-                                "Main line"
+                                "Southern section"
                             ],
                             181
                         ]
@@ -22931,10 +22921,7 @@
                             ]
                         ],
                         "stations": [
-                            [
-                                122,
-                                "Main line"
-                            ],
+                            122,
                             199,
                             146,
                             [
@@ -22948,7 +22935,7 @@
                             65,
                             [
                                 205,
-                                "Bestyakh branch"
+                                "Titicaca branch"
                             ],
                             31,
                             206,
@@ -24525,7 +24512,7 @@
                             361,
                             [
                                 362,
-                                "Thuwal branch"
+                                "Al-Hawiyah branch"
                             ],
                             363,
                             [
@@ -24781,7 +24768,7 @@
                             ],
                             [
                                 385,
-                                "Main line"
+                                "Goonerville branch"
                             ],
                             386,
                             387,
@@ -24856,7 +24843,10 @@
                         ],
                         "stations": [
                             387,
-                            392,
+                            [
+                                392,
+                                "Saint Marc branch"
+                            ],
                             393,
                             394
                         ]
@@ -24927,8 +24917,14 @@
                         ],
                         "stations": [
                             378,
-                            396,
-                            397,
+                            [
+                                396,
+                                "East Grand Bahama branch"
+                            ],
+                            [
+                                397,
+                                "North Normans Cay branch"
+                            ],
                             [
                                 398,
                                 "Bahamas branch"
@@ -26124,7 +26120,10 @@
                             ]
                         ],
                         "stations": [
-                            467,
+                            [
+                                467,
+                                "Sevan Ring"
+                            ],
                             468,
                             463
                         ]
@@ -26150,7 +26149,10 @@
                         ],
                         "stations": [
                             469,
-                            467,
+                            [
+                                467,
+                                ""
+                            ],
                             470
                         ]
                     }
@@ -27517,7 +27519,7 @@
                             ],
                             [
                                 549,
-                                ""
+                                "Quemo branch"
                             ],
                             550,
                             316
@@ -28035,12 +28037,18 @@
                                 591,
                                 "Eastbound Tube"
                             ],
-                            592,
+                            [
+                                592,
+                                "Eastbound Tube"
+                            ],
                             [
                                 593,
                                 "Eastbound Tube"
                             ],
-                            594,
+                            [
+                                594,
+                                "Eastbound Tube"
+                            ],
                             [
                                 595,
                                 "Eastbound Tube"
@@ -28050,10 +28058,6 @@
                             598,
                             [
                                 599,
-                                "Eastbound Tube"
-                            ],
-                            [
-                                593,
                                 "Eastbound Tube"
                             ],
                             [
@@ -28122,12 +28126,18 @@
                                 591,
                                 "Westbound Tube"
                             ],
-                            592,
+                            [
+                                592,
+                                "Westbound Tube"
+                            ],
                             [
                                 593,
                                 "Westbound Tube"
                             ],
-                            594,
+                            [
+                                594,
+                                "Westbound Tube"
+                            ],
                             [
                                 595,
                                 "Westbound Tube"
@@ -28140,10 +28150,6 @@
                                 "Westbound Tube"
                             ],
                             604,
-                            [
-                                593,
-                                "Westbound Tube"
-                            ],
                             [
                                 600,
                                 "Westbound Tube"
@@ -28198,9 +28204,18 @@
                             ]
                         ],
                         "stations": [
-                            606,
-                            607,
-                            608,
+                            [
+                                606,
+                                "Northbound Tube"
+                            ],
+                            [
+                                607,
+                                "Northbound Tube"
+                            ],
+                            [
+                                608,
+                                "Northbound Tube"
+                            ],
                             [
                                 609,
                                 "Northbound Tube"
@@ -28231,9 +28246,18 @@
                             ]
                         ],
                         "stations": [
-                            606,
-                            607,
-                            608,
+                            [
+                                606,
+                                "Southbound Tube"
+                            ],
+                            [
+                                607,
+                                "Southbound Tube"
+                            ],
+                            [
+                                608,
+                                "Southbound Tube"
+                            ],
                             [
                                 609,
                                 "Southbound Tube"
@@ -28828,7 +28852,10 @@
                                 642,
                                 "Minneapolis branch"
                             ],
-                            643,
+                            [
+                                643,
+                                "North East Owls branch"
+                            ],
                             [
                                 644,
                                 "Canadian branch"
@@ -29041,15 +29068,15 @@
                         ],
                         "stations": [
                             636,
+                            1233,
                             1234,
                             1235,
-                            1236,
                             [
-                                1237,
+                                1236,
                                 "White Fish branch"
                             ],
                             [
-                                1238,
+                                1237,
                                 "Montargent branch"
                             ]
                         ]
@@ -29067,10 +29094,10 @@
                         ],
                         "stations": [
                             [
-                                1237,
+                                1236,
                                 "Main line"
                             ],
-                            1239
+                            1238
                         ]
                     },
                     "Montargent branch": {
@@ -29082,7 +29109,7 @@
                         ],
                         "stations": [
                             [
-                                1238,
+                                1237,
                                 "Main line"
                             ]
                         ]
@@ -29107,8 +29134,8 @@
                             ]
                         ],
                         "stations": [
-                            1240,
-                            1241
+                            1239,
+                            1240
                         ]
                     }
                 }
@@ -30149,8 +30176,7 @@
                             761,
                             [
                                 762,
-                                "Bilibili branch",
-                                "Changan branch"
+                                "Bilibili branch"
                             ],
                             [
                                 763,
@@ -30235,8 +30261,7 @@
                         "stations": [
                             [
                                 762,
-                                "Main line",
-                                "Changan branch"
+                                "Main line"
                             ],
                             770,
                             771
@@ -30256,8 +30281,7 @@
                         "stations": [
                             [
                                 762,
-                                "Main line",
-                                "Bilibili branch"
+                                "Main line"
                             ],
                             772
                         ]
@@ -30655,7 +30679,7 @@
                             755,
                             [
                                 797,
-                                "Gobi Transport connector"
+                                "Guiyang East Elevator"
                             ],
                             [
                                 798,
@@ -31909,7 +31933,7 @@
                             569,
                             [
                                 860,
-                                "Kabul branch"
+                                "Yeken branch"
                             ],
                             [
                                 861,
@@ -33190,8 +33214,7 @@
                             ],
                             [
                                 957,
-                                "Napier branch",
-                                "Wanganui ramp"
+                                "Napier branch"
                             ],
                             958,
                             959,
@@ -36952,7 +36975,6 @@
                         ],
                         "stations": [
                             1101,
-                            1101,
                             1102
                         ]
                     },
@@ -38652,7 +38674,7 @@
                             1151,
                             [
                                 1152,
-                                "Aram branch"
+                                "Euphrates branch"
                             ],
                             1153,
                             1154
