@@ -10429,7 +10429,7 @@
                 "Amtrak": {
                     "City of New Orleans": [
                         "",
-                        "Southbound Disc to Northbound Disc"
+                        "Southbound Tube to Northbound Tube"
                     ],
                     "Yartville": [
                         "",
@@ -10448,7 +10448,7 @@
                 "Amtrak": {
                     "City of New Orleans": [
                         "",
-                        "Southbound Disc to Northbound Disc"
+                        "Southbound Tube to Northbound Tube"
                     ],
                     "Volunteer": [
                         "",
@@ -10467,7 +10467,7 @@
                 "Amtrak": {
                     "City of New Orleans": [
                         "",
-                        "Southbound Disc to Northbound Disc"
+                        "Southbound Tube to Northbound Tube"
                     ],
                     "Volunteer": [
                         "",
@@ -28393,7 +28393,7 @@
                             ],
                             [
                                 -31669,
-                                -5873
+                                -3681
                             ]
                         ],
                         "stations": [
@@ -28423,6 +28423,18 @@
                             ],
                             [
                                 611,
+                                "Northbound Tube"
+                            ],
+                            [
+                                612,
+                                "Northbound Tube"
+                            ],
+                            [
+                                613,
+                                "Northbound Tube"
+                            ],
+                            [
+                                614,
                                 "Northbound Tube"
                             ]
                         ]
@@ -28435,7 +28447,7 @@
                             ],
                             [
                                 -31657,
-                                -5873
+                                -3681
                             ]
                         ],
                         "stations": [
@@ -28466,58 +28478,18 @@
                             [
                                 611,
                                 "Southbound Tube"
-                            ]
-                        ]
-                    },
-                    "Southbound Disc": {
-                        "vertices": [
-                            [
-                                -31669,
-                                -5808
                             ],
                             [
-                                -31669,
-                                -5255
-                            ]
-                        ],
-                        "stations": [
-                            [
                                 612,
-                                "Northbound Disc"
+                                "Southbound Tube"
                             ],
                             [
                                 613,
-                                "Northbound Disc"
+                                "Southbound Tube"
                             ],
                             [
                                 614,
-                                "Northbound Disc"
-                            ]
-                        ]
-                    },
-                    "Northbound Disc": {
-                        "vertices": [
-                            [
-                                -31657,
-                                -5808
-                            ],
-                            [
-                                -31657,
-                                -5255
-                            ]
-                        ],
-                        "stations": [
-                            [
-                                612,
-                                "Southbound Disc"
-                            ],
-                            [
-                                613,
-                                "Southbound Disc"
-                            ],
-                            [
-                                614,
-                                "Southbound Disc"
+                                "Southbound Tube"
                             ]
                         ]
                     }
