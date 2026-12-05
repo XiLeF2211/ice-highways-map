@@ -18886,138 +18886,19 @@
             }
         },
         {
-            "name": "Skien JCT",
-            "type": "jct",
-            "x": 3331.0,
-            "z": -16115.0,
-            "id": 1096,
-            "lines": {
-                "Vy (Norway Ice Boat System)": {
-                    "Denmark": [
-                        "",
-                        "Main line"
-                    ]
-                }
-            }
-        },
-        {
-            "name": "North Denmark",
-            "x": 3560.5,
-            "z": -15238.5,
-            "id": 1097,
-            "lines": {
-                "Vy (Norway Ice Boat System)": {
-                    "Denmark": [
-                        "",
-                        "Main line"
-                    ]
-                }
-            }
-        },
-        {
-            "name": "North Denmark JCT",
-            "type": "jct",
-            "x": 4183.0,
-            "z": -15238.0,
-            "id": 1098,
-            "lines": {
-                "Vy (Norway Ice Boat System)": {
-                    "Denmark": [
-                        "",
-                        "Main line to Gothenburg branch"
-                    ]
-                }
-            }
-        },
-        {
-            "name": "Anholt",
-            "x": 4230.0,
-            "z": -14849.0,
-            "id": 1099,
-            "lines": {
-                "Vy (Norway Ice Boat System)": {
-                    "Denmark": [
-                        "",
-                        "Main line"
-                    ]
-                }
-            }
-        },
-        {
             "name": "Copenhagen",
             "x": 4230.0,
             "z": -14364.0,
-            "id": 1100,
+            "id": 1096,
             "lines": {
                 "Vy (Norway Ice Boat System)": {
-                    "Denmark": [
-                        "",
-                        "Main line"
-                    ],
                     "Denmark-PLC": [
                         "",
                         "Main line"
-                    ]
-                }
-            }
-        },
-        {
-            "name": "Hamburg",
-            "x": 3496.5,
-            "z": -13356.5,
-            "id": 1101,
-            "lines": {
-                "Vy (Norway Ice Boat System)": {
-                    "Denmark": [
-                        "",
-                        "Main line"
-                    ]
-                }
-            }
-        },
-        {
-            "name": "England",
-            "x": 3696.5,
-            "z": -14216.5,
-            "id": 1102,
-            "lines": {
-                "Vy (Norway Ice Boat System)": {
-                    "Denmark": [
-                        "",
-                        "Main line"
-                    ]
-                }
-            }
-        },
-        {
-            "name": "Schleswig",
-            "x": 3401.5,
-            "z": -13832.5,
-            "id": 1103,
-            "lines": {
-                "Vy (Norway Ice Boat System)": {
-                    "Denmark": [
-                        "",
-                        "Main line"
-                    ]
-                }
-            }
-        },
-        {
-            "name": "Gothenburg JCT",
-            "type": "jct",
-            "x": 4281.0,
-            "z": -15433.0,
-            "id": 1104,
-            "lines": {
-                "Vy (Norway Ice Boat System)": {
-                    "Denmark": [
-                        "",
-                        "Gothenburg branch"
                     ],
-                    "Sweden": [
+                    "Denmark": [
                         "",
-                        "Gothenburg line"
+                        "Main line"
                     ]
                 }
             }
@@ -19038,7 +18919,7 @@
             "name": "Memel (PLC)",
             "x": 7732.0,
             "z": -14296.0,
-            "id": 1105,
+            "id": 1097,
             "lines": {
                 "Vy (Norway Ice Boat System)": {
                     "Denmark-PLC": [
@@ -19052,7 +18933,7 @@
             "name": "Bornholm",
             "x": 5287.5,
             "z": -14152.5,
-            "id": 1106,
+            "id": 1098,
             "lines": {
                 "Vy (Norway Ice Boat System)": {
                     "Denmark-PLC": [
@@ -19066,7 +18947,7 @@
             "name": "New Horizon",
             "x": 8100.0,
             "z": -22153.0,
-            "id": 1107,
+            "id": 1099,
             "lines": {
                 "Vy (Norway Ice Boat System)": {
                     "Finland": [
@@ -19081,7 +18962,7 @@
             "type": "jct",
             "x": 6070.0,
             "z": -21784.0,
-            "id": 1108,
+            "id": 1100,
             "lines": {
                 "Vy (Norway Ice Boat System)": {
                     "Finland": [
@@ -19102,7 +18983,7 @@
             "z": -19556.0,
             "y1": 89.0,
             "y2": 89.0,
-            "id": 1109,
+            "id": 1101,
             "lines": {
                 "Vy (Norway Ice Boat System)": {
                     "Finland": [
@@ -19119,7 +19000,7 @@
             "z": -19556,
             "y1": 89,
             "y2": 83,
-            "id": 1110,
+            "id": 1102,
             "lines": {
                 "Vy (Norway Ice Boat System)": {
                     "Finland-Russia": [
@@ -19136,7 +19017,7 @@
             "z": -19562,
             "y1": 83,
             "y2": 89,
-            "id": 1111,
+            "id": 1103,
             "lines": {
                 "Vy (Norway Ice Boat System)": {
                     "Finland-Russia": [
@@ -19153,7 +19034,7 @@
             "z": -17371,
             "y1": 89,
             "y2": 10,
-            "id": 1112,
+            "id": 1104,
             "lines": {
                 "Vy (Norway Ice Boat System)": {
                     "Finland-Russia": [
@@ -19167,7 +19048,7 @@
             "name": "St Petersburg International",
             "x": 10870,
             "z": -16778,
-            "id": 1113,
+            "id": 1105,
             "lines": {
                 "Vy (Norway Ice Boat System)": {
                     "Finland-Russia": [
@@ -19181,7 +19062,7 @@
             "name": "Lagunen Storcenter",
             "x": 1969.0,
             "z": -16981.0,
-            "id": 1114,
+            "id": 1106,
             "lines": {
                 "Vy (Norway Ice Boat System)": {
                     "Lower Circle": [
@@ -19195,7 +19076,7 @@
             "name": "Førde",
             "x": 1969.0,
             "z": -17389.0,
-            "id": 1115,
+            "id": 1107,
             "lines": {
                 "Vy (Norway Ice Boat System)": {
                     "Lower Circle": [
@@ -19209,7 +19090,7 @@
             "name": "Alesund Underground",
             "x": 2425.0,
             "z": -17799.0,
-            "id": 1116,
+            "id": 1108,
             "lines": {
                 "Vy (Norway Ice Boat System)": {
                     "Lower Circle": [
@@ -19224,7 +19105,7 @@
             "name": "Geilo Lower",
             "x": 2920.0,
             "z": -16839.0,
-            "id": 1117,
+            "id": 1109,
             "lines": {
                 "Vy (Norway Ice Boat System)": {
                     "Lower Circle": [
@@ -19238,7 +19119,7 @@
             "name": "Finse (Great line)",
             "x": 2633.0,
             "z": -16839.0,
-            "id": 1118,
+            "id": 1110,
             "lines": {
                 "Vy (Norway Ice Boat System)": {
                     "Lower Circle": [
@@ -19253,7 +19134,7 @@
             "type": "jct",
             "x": 2523.0,
             "z": -16839.0,
-            "id": 1119,
+            "id": 1111,
             "lines": {
                 "Vy (Norway Ice Boat System)": {
                     "Lower Circle": [
@@ -19267,7 +19148,7 @@
             "name": "Floro",
             "x": 1967.5,
             "z": -17547.5,
-            "id": 1120,
+            "id": 1112,
             "lines": {
                 "Vy (Norway Ice Boat System)": {
                     "Lower Circle": [
@@ -19281,7 +19162,7 @@
             "name": "Voss",
             "x": 2317.0,
             "z": -16839.0,
-            "id": 1121,
+            "id": 1113,
             "lines": {
                 "Vy (Norway Ice Boat System)": {
                     "Lower Circle": [
@@ -19295,7 +19176,7 @@
             "name": "Fronningen",
             "x": 2523.0,
             "z": -17156.0,
-            "id": 1122,
+            "id": 1114,
             "lines": {
                 "Vy (Norway Ice Boat System)": {
                     "Lower Circle": [
@@ -19312,7 +19193,7 @@
             "z": -15738.0,
             "y1": 75.0,
             "y2": -62.0,
-            "id": 1123,
+            "id": 1115,
             "lines": {
                 "Vy (Norway Ice Boat System)": {
                     "Lower South Norway": [
@@ -19339,7 +19220,7 @@
             "type": "jct",
             "x": 2680.0,
             "z": -15638.0,
-            "id": 1124,
+            "id": 1116,
             "lines": {
                 "Vy (Norway Ice Boat System)": {
                     "Lower South Norway": [
@@ -19353,7 +19234,7 @@
             "name": "Kristiansand",
             "x": 2900.0,
             "z": -15636.0,
-            "id": 1125,
+            "id": 1117,
             "lines": {
                 "Vy (Norway Ice Boat System)": {
                     "Lower South Norway": [
@@ -19367,7 +19248,7 @@
             "name": "Drangedal",
             "x": 3031.0,
             "z": -16117.0,
-            "id": 1126,
+            "id": 1118,
             "lines": {
                 "Vy (Norway Ice Boat System)": {
                     "Lower South Norway": [
@@ -19384,7 +19265,7 @@
             "z": -16232.0,
             "y1": -63.0,
             "y2": -62.0,
-            "id": 1127,
+            "id": 1119,
             "lines": {
                 "Vy (Norway Ice Boat System)": {
                     "Lower South Norway": [
@@ -19401,7 +19282,7 @@
             "z": -15734.0,
             "y1": -63.0,
             "y2": -62.0,
-            "id": 1128,
+            "id": 1120,
             "lines": {
                 "Vy (Norway Ice Boat System)": {
                     "Lower South Norway": [
@@ -19418,7 +19299,7 @@
             "z": -16228.0,
             "y1": 75.0,
             "y2": -62.0,
-            "id": 1129,
+            "id": 1121,
             "lines": {
                 "Vy (Norway Ice Boat System)": {
                     "Lower South Norway": [
@@ -19432,7 +19313,7 @@
             "name": "West Adger",
             "x": 2680.0,
             "z": -15587.0,
-            "id": 1130,
+            "id": 1122,
             "lines": {
                 "Vy (Norway Ice Boat System)": {
                     "Lower South Norway": [
@@ -19447,7 +19328,7 @@
             "type": "jct",
             "x": 3751.0,
             "z": -18490.0,
-            "id": 1131,
+            "id": 1123,
             "lines": {
                 "Vy (Norway Ice Boat System)": {
                     "Middle North": [
@@ -19464,7 +19345,7 @@
             "z": -18861.0,
             "y1": 71.0,
             "y2": 71.0,
-            "id": 1132,
+            "id": 1124,
             "lines": {
                 "Vy (Norway Ice Boat System)": {
                     "Middle North": [
@@ -19481,7 +19362,7 @@
             "z": -18861.0,
             "y1": 66.0,
             "y2": 71.0,
-            "id": 1133,
+            "id": 1125,
             "lines": {
                 "Vy (Norway Ice Boat System)": {
                     "Middle North": [
@@ -19495,7 +19376,7 @@
             "name": "Östersund",
             "x": 5164.5,
             "z": -18489.5,
-            "id": 1134,
+            "id": 1126,
             "lines": {
                 "Vy (Norway Ice Boat System)": {
                     "Middle North": [
@@ -19512,7 +19393,7 @@
             "z": -21480.0,
             "y1": 75.0,
             "y2": 76.0,
-            "id": 1135,
+            "id": 1127,
             "lines": {
                 "Vy (Norway Ice Boat System)": {
                     "Svalbard": [
@@ -19526,7 +19407,7 @@
             "name": "Newer Friendland",
             "x": 6070.0,
             "z": -21834.0,
-            "id": 1136,
+            "id": 1128,
             "lines": {
                 "Vy (Norway Ice Boat System)": {
                     "Svalbard": [
@@ -19543,7 +19424,7 @@
             "z": -21917.0,
             "y1": 65.0,
             "y2": 76.0,
-            "id": 1137,
+            "id": 1129,
             "lines": {
                 "Vy (Norway Ice Boat System)": {
                     "Svalbard": [
@@ -19560,7 +19441,7 @@
             "z": -27158.0,
             "y1": -62.0,
             "y2": 76.0,
-            "id": 1138,
+            "id": 1130,
             "lines": {
                 "Vy (Norway Ice Boat System)": {
                     "Svalbard": [
@@ -19574,7 +19455,7 @@
             "name": "Longyearbyen",
             "x": 5655.0,
             "z": -28104.0,
-            "id": 1139,
+            "id": 1131,
             "lines": {
                 "Vy (Norway Ice Boat System)": {
                     "Svalbard": [
@@ -19589,7 +19470,7 @@
             "type": "jct",
             "x": 6070.5,
             "z": -28087.5,
-            "id": 1140,
+            "id": 1132,
             "lines": {
                 "Vy (Norway Ice Boat System)": {
                     "Svalbard": [
@@ -19606,7 +19487,7 @@
             "z": -16617.0,
             "y1": 65.0,
             "y2": 76.0,
-            "id": 1141,
+            "id": 1133,
             "lines": {
                 "Vy (Norway Ice Boat System)": {
                     "Sweden": [
@@ -19623,7 +19504,7 @@
             "z": -16618.0,
             "y1": 73.0,
             "y2": 76.0,
-            "id": 1142,
+            "id": 1134,
             "lines": {
                 "Vy (Norway Ice Boat System)": {
                     "Sweden": [
@@ -19637,7 +19518,7 @@
             "name": "Kongsberg",
             "x": 4280.0,
             "z": -16618.0,
-            "id": 1143,
+            "id": 1135,
             "lines": {
                 "Vy (Norway Ice Boat System)": {
                     "Sweden": [
@@ -19651,7 +19532,7 @@
             "name": "Skotterud",
             "x": 4344.5,
             "z": -16567.5,
-            "id": 1144,
+            "id": 1136,
             "lines": {
                 "Vy (Norway Ice Boat System)": {
                     "Sweden": [
@@ -19668,7 +19549,7 @@
             "z": -16311.0,
             "y1": 65.0,
             "y2": 76.0,
-            "id": 1145,
+            "id": 1137,
             "lines": {
                 "Vy (Norway Ice Boat System)": {
                     "Sweden": [
@@ -19685,7 +19566,7 @@
             "z": -16311.0,
             "y1": 69.0,
             "y2": 76.0,
-            "id": 1146,
+            "id": 1138,
             "lines": {
                 "Vy (Norway Ice Boat System)": {
                     "Sweden": [
@@ -19699,7 +19580,7 @@
             "name": "Karlstad",
             "x": 4907.0,
             "z": -16311.0,
-            "id": 1147,
+            "id": 1139,
             "lines": {
                 "Vy (Norway Ice Boat System)": {
                     "Sweden": [
@@ -19716,7 +19597,7 @@
             "z": -16311.0,
             "y1": 65.0,
             "y2": 76.0,
-            "id": 1148,
+            "id": 1140,
             "lines": {
                 "Vy (Norway Ice Boat System)": {
                     "Sweden": [
@@ -19731,7 +19612,7 @@
             "type": "jct",
             "x": 5896.5,
             "z": -16249.5,
-            "id": 1149,
+            "id": 1141,
             "lines": {
                 "Vy (Norway Ice Boat System)": {
                     "Sweden": [
@@ -19745,7 +19626,7 @@
             "name": "Stockholm International",
             "x": 6432.0,
             "z": -16249.0,
-            "id": 1150,
+            "id": 1142,
             "lines": {
                 "Vy (Norway Ice Boat System)": {
                     "Sweden": [
@@ -19759,12 +19640,31 @@
             "name": "Ed",
             "x": 4254.0,
             "z": -15966.0,
-            "id": 1151,
+            "id": 1143,
             "lines": {
                 "Vy (Norway Ice Boat System)": {
                     "Sweden": [
                         "",
                         "Gothenburg line to Oslo-Ed Bypass"
+                    ]
+                }
+            }
+        },
+        {
+            "name": "Gothenburg JCT",
+            "type": "jct",
+            "x": 4281.0,
+            "z": -15433.0,
+            "id": 1144,
+            "lines": {
+                "Vy (Norway Ice Boat System)": {
+                    "Sweden": [
+                        "",
+                        "Gothenburg line"
+                    ],
+                    "Denmark": [
+                        "",
+                        "Gothenburg branch"
                     ]
                 }
             }
@@ -19815,7 +19715,7 @@
             "name": "Drottningstad",
             "x": 5626.0,
             "z": -16249.0,
-            "id": 1152,
+            "id": 1145,
             "lines": {
                 "Vy (Norway Ice Boat System)": {
                     "Sweden": [
@@ -19830,7 +19730,7 @@
             "type": "jct",
             "x": 4344.0,
             "z": -16311.0,
-            "id": 1153,
+            "id": 1146,
             "lines": {
                 "Vy (Norway Ice Boat System)": {
                     "Sweden": [
@@ -19844,7 +19744,7 @@
             "name": "Gothenburg (Y\u003d65)",
             "x": 4344.0,
             "z": -15382.0,
-            "id": 1154,
+            "id": 1147,
             "lines": {
                 "Vy (Norway Ice Boat System)": {
                     "Sweden": [
@@ -19855,10 +19755,124 @@
             }
         },
         {
+            "name": "Skien JCT",
+            "type": "jct",
+            "x": 3331.0,
+            "z": -16115.0,
+            "id": 1148,
+            "lines": {
+                "Vy (Norway Ice Boat System)": {
+                    "Denmark": [
+                        "",
+                        "Main line"
+                    ]
+                }
+            }
+        },
+        {
+            "name": "North Denmark",
+            "x": 3560.5,
+            "z": -15238.5,
+            "id": 1149,
+            "lines": {
+                "Vy (Norway Ice Boat System)": {
+                    "Denmark": [
+                        "",
+                        "Main line"
+                    ]
+                }
+            }
+        },
+        {
+            "name": "North Denmark JCT",
+            "type": "jct",
+            "x": 4183.0,
+            "z": -15238.0,
+            "id": 1150,
+            "lines": {
+                "Vy (Norway Ice Boat System)": {
+                    "Denmark": [
+                        "",
+                        "Main line to Gothenburg branch"
+                    ]
+                }
+            }
+        },
+        {
+            "name": "Anholt",
+            "x": 4230.0,
+            "z": -14849.0,
+            "id": 1151,
+            "lines": {
+                "Vy (Norway Ice Boat System)": {
+                    "Denmark": [
+                        "",
+                        "Main line"
+                    ]
+                }
+            }
+        },
+        {
+            "name": "Hamburg",
+            "x": 3496.5,
+            "z": -13356.5,
+            "id": 1152,
+            "lines": {
+                "Vy (Norway Ice Boat System)": {
+                    "Denmark": [
+                        "",
+                        "Main line"
+                    ]
+                }
+            }
+        },
+        {
+            "name": "England",
+            "x": 3696.5,
+            "z": -14216.5,
+            "id": 1153,
+            "lines": {
+                "Vy (Norway Ice Boat System)": {
+                    "Denmark": [
+                        "",
+                        "Main line"
+                    ]
+                }
+            }
+        },
+        {
+            "name": "Schleswig",
+            "x": 3496.5,
+            "z": -13640.5,
+            "id": 1154,
+            "lines": {
+                "Vy (Norway Ice Boat System)": {
+                    "Denmark": [
+                        "",
+                        "Main line"
+                    ]
+                }
+            }
+        },
+        {
+            "name": "Altana",
+            "x": 3400.5,
+            "z": -13912.5,
+            "id": 1155,
+            "lines": {
+                "Vy (Norway Ice Boat System)": {
+                    "Denmark": [
+                        "",
+                        "Main line"
+                    ]
+                }
+            }
+        },
+        {
             "name": "Strasbourg East",
             "x": 2765,
             "z": -10968,
-            "id": 1155,
+            "id": 1156,
             "lines": {
                 "French Intercity Highway": {
                     "Strasbourg-Metz": [
@@ -19872,7 +19886,7 @@
             "name": "Strasbourg West",
             "x": 2691,
             "z": -10970,
-            "id": 1156,
+            "id": 1157,
             "lines": {
                 "French Intercity Highway": {
                     "Strasbourg-Metz": [
@@ -19886,7 +19900,7 @@
             "name": "Metz East",
             "x": 2353,
             "z": -11008,
-            "id": 1157,
+            "id": 1158,
             "lines": {
                 "French Intercity Highway": {
                     "Strasbourg-Metz": [
@@ -19900,7 +19914,7 @@
             "name": "Metz West",
             "x": 2159,
             "z": -11008,
-            "id": 1158,
+            "id": 1159,
             "lines": {
                 "French Intercity Highway": {
                     "Metz-Paris": [
@@ -19914,7 +19928,7 @@
             "name": "Paris",
             "x": 933,
             "z": -11007,
-            "id": 1159,
+            "id": 1160,
             "lines": {
                 "French Intercity Highway": {
                     "Metz-Paris": [
@@ -19940,7 +19954,7 @@
                     ]
                 ]
             ],
-            "id": 1160,
+            "id": 1161,
             "lines": {
                 "Palestine": {
                     "Purple": [
@@ -19959,7 +19973,7 @@
             "type": "jct",
             "x": 13000,
             "z": -4393,
-            "id": 1161,
+            "id": 1162,
             "lines": {
                 "Palestine": {
                     "Purple": [
@@ -19973,7 +19987,7 @@
             "name": "Sham",
             "x": 13297,
             "z": -4393,
-            "id": 1162,
+            "id": 1163,
             "lines": {
                 "Palestine": {
                     "Purple": [
@@ -19988,7 +20002,7 @@
             "type": "jct",
             "x": 13575,
             "z": -4393,
-            "id": 1163,
+            "id": 1164,
             "lines": {
                 "Palestine": {
                     "Purple": [
@@ -20002,7 +20016,7 @@
             "name": "EMC Mafia",
             "x": 13840,
             "z": -4393,
-            "id": 1164,
+            "id": 1165,
             "lines": {
                 "Palestine": {
                     "Purple": [
@@ -20017,7 +20031,7 @@
             "type": "jct",
             "x": 14050,
             "z": -5193,
-            "id": 1165,
+            "id": 1166,
             "lines": {
                 "Palestine": {
                     "Purple": [
@@ -20032,7 +20046,7 @@
             "type": "elev-ew",
             "x": 14050,
             "z": -5400,
-            "id": 1166,
+            "id": 1167,
             "lines": {
                 "Palestine": {
                     "Purple": [
@@ -20046,7 +20060,7 @@
             "name": "Ar Raqqah",
             "x": 14050,
             "z": -5465,
-            "id": 1167,
+            "id": 1168,
             "lines": {
                 "Palestine": {
                     "Purple": [
@@ -20060,7 +20074,7 @@
             "name": "Jezzine",
             "x": 13000,
             "z": -4592,
-            "id": 1168,
+            "id": 1169,
             "lines": {
                 "Palestine": {
                     "Purple": [
@@ -20074,7 +20088,7 @@
             "name": "Aram",
             "x": 13575,
             "z": -4562,
-            "id": 1169,
+            "id": 1170,
             "lines": {
                 "Palestine": {
                     "Purple": [
@@ -20088,7 +20102,7 @@
             "name": "Euphrates",
             "x": 14315,
             "z": -5193,
-            "id": 1170,
+            "id": 1171,
             "lines": {
                 "Palestine": {
                     "Purple": [
@@ -20103,7 +20117,7 @@
             "type": "elev-ew",
             "x": 12912,
             "z": -4332,
-            "id": 1171,
+            "id": 1172,
             "lines": {
                 "Palestine": {
                     "Orange": [
@@ -20117,7 +20131,7 @@
             "name": "Quneitra",
             "x": 12919,
             "z": -4222,
-            "id": 1172,
+            "id": 1173,
             "lines": {
                 "Palestine": {
                     "Orange": [
@@ -20131,7 +20145,7 @@
             "name": "Jerusalem",
             "x": 12727,
             "z": -3927,
-            "id": 1173,
+            "id": 1174,
             "lines": {
                 "Palestine": {
                     "Orange": [
@@ -20146,7 +20160,7 @@
             "type": "jct",
             "x": 13450,
             "z": -9113.5,
-            "id": 1174,
+            "id": 1175,
             "lines": {
                 "CSSS": {
                     "Black Sea": [
@@ -20161,7 +20175,7 @@
             "type": "jct",
             "x": 14051.5,
             "z": -9113.5,
-            "id": 1175,
+            "id": 1176,
             "lines": {
                 "CSSS": {
                     "Black Sea": [
@@ -20176,7 +20190,7 @@
             "type": "jct",
             "x": 14439.5,
             "z": -9113.5,
-            "id": 1176,
+            "id": 1177,
             "lines": {
                 "CSSS": {
                     "Black Sea": [
@@ -20205,7 +20219,7 @@
                     ]
                 ]
             ],
-            "id": 1177,
+            "id": 1178,
             "lines": {
                 "CSSS": {
                     "Black Sea": [
@@ -20223,7 +20237,7 @@
             "name": "Maykop-Cicassia",
             "x": 14439,
             "z": -9094,
-            "id": 1178,
+            "id": 1179,
             "lines": {
                 "CSSS": {
                     "Black Sea": [
@@ -20238,7 +20252,7 @@
             "type": "jct",
             "x": 14883.5,
             "z": -9113.5,
-            "id": 1179,
+            "id": 1180,
             "lines": {
                 "CSSS": {
                     "Poti": [
@@ -20253,7 +20267,7 @@
             "type": "jct",
             "x": 14883.5,
             "z": -8873.5,
-            "id": 1180,
+            "id": 1181,
             "lines": {
                 "CSSS": {
                     "Poti": [
@@ -20267,7 +20281,7 @@
             "name": "Poti",
             "x": 14883.5,
             "z": -8335.5,
-            "id": 1181,
+            "id": 1182,
             "lines": {
                 "CSSS": {
                     "Poti": [
@@ -20281,7 +20295,7 @@
             "name": "Constantinopolis",
             "x": 10426.5,
             "z": -7591.5,
-            "id": 1182,
+            "id": 1183,
             "lines": {
                 "Sicily": {
                     "Sicily Main": [
@@ -20296,7 +20310,7 @@
             "type": "jct",
             "x": 10426.5,
             "z": -7447.5,
-            "id": 1183,
+            "id": 1184,
             "lines": {
                 "Sicily": {
                     "Sicily Main": [
@@ -20310,7 +20324,7 @@
             "name": "Aegis",
             "x": 9482.5,
             "z": -7254.5,
-            "id": 1184,
+            "id": 1185,
             "lines": {
                 "Sicily": {
                     "Sicily Main": [
@@ -20324,7 +20338,7 @@
             "name": "St. John, Acadia",
             "x": -23718,
             "z": -9449,
-            "id": 1185,
+            "id": 1186,
             "lines": {
                 "Acadia": {
                     "Acadia Line": [
@@ -20338,7 +20352,7 @@
             "name": "Mont Tremblant Green Line",
             "x": -26441,
             "z": -9449,
-            "id": 1186,
+            "id": 1187,
             "lines": {
                 "Acadia": {
                     "Acadia Line": [
@@ -20352,7 +20366,7 @@
             "name": "Montreal, Acadia",
             "x": -26615,
             "z": -9449,
-            "id": 1187,
+            "id": 1188,
             "lines": {
                 "Acadia": {
                     "Acadia Line": [
@@ -20367,7 +20381,7 @@
             "type": "jct",
             "x": -24952,
             "z": -9449,
-            "id": 1188,
+            "id": 1189,
             "lines": {
                 "Acadia": {
                     "Acadia Line": [
@@ -20382,7 +20396,7 @@
             "type": "jct",
             "x": -22722,
             "z": -9449,
-            "id": 1189,
+            "id": 1190,
             "lines": {
                 "Acadia": {
                     "Acadia Line": [
@@ -20397,7 +20411,7 @@
             "type": "jct",
             "x": -24552,
             "z": -9449,
-            "id": 1190,
+            "id": 1191,
             "lines": {
                 "Acadia": {
                     "Acadia Line": [
@@ -20411,7 +20425,7 @@
             "name": "Charlottetown, Acadia",
             "x": -22722,
             "z": -9871,
-            "id": 1191,
+            "id": 1192,
             "lines": {
                 "Acadia": {
                     "Acadia Line": [
@@ -20426,7 +20440,7 @@
             "type": "jct",
             "x": -22722,
             "z": -10121,
-            "id": 1192,
+            "id": 1193,
             "lines": {
                 "Acadia": {
                     "Acadia Line": [
@@ -20441,7 +20455,7 @@
             "type": "jct",
             "x": -24552,
             "z": -10121,
-            "id": 1193,
+            "id": 1194,
             "lines": {
                 "Acadia": {
                     "Acadia Line": [
@@ -20455,7 +20469,7 @@
             "name": "Augusta, Acadia",
             "x": -24952,
             "z": -8915,
-            "id": 1194,
+            "id": 1195,
             "lines": {
                 "Acadia": {
                     "Acadia Line": [
@@ -20492,7 +20506,7 @@
                 ]
             ],
             "notes": "Japanese: 北風マップアート製図台東口駅",
-            "id": 1195,
+            "id": 1196,
             "lines": {
                 "Railways": {
                     "Kitakaze Railways (Rail)": [
@@ -20506,7 +20520,7 @@
             "name": "Roman Empire",
             "x": 815,
             "z": -11878,
-            "id": 1196,
+            "id": 1197,
             "lines": {
                 "NL": {
                     "Netherlands-France by Vy": [
@@ -20523,7 +20537,7 @@
             "z": -11371,
             "y1": -62,
             "y2": 64,
-            "id": 1197,
+            "id": 1198,
             "lines": {
                 "NL": {
                     "Netherlands-France by Vy": [
@@ -20537,7 +20551,7 @@
             "name": "Montevrain",
             "x": 493,
             "z": -11367,
-            "id": 1198,
+            "id": 1199,
             "lines": {
                 "NL": {
                     "Netherlands-France by Vy": [
@@ -20551,7 +20565,7 @@
             "name": "Normandie",
             "x": 316,
             "z": -11367,
-            "id": 1199,
+            "id": 1200,
             "lines": {
                 "NL": {
                     "Netherlands-France by Vy": [
@@ -20568,7 +20582,7 @@
             "z": -11342,
             "y1": 64,
             "y2": 64,
-            "id": 1200,
+            "id": 1201,
             "lines": {
                 "NL": {
                     "Netherlands-France by Vy": [
@@ -20582,7 +20596,7 @@
             "name": "Paris (SNCF)",
             "x": 616,
             "z": -10856,
-            "id": 1201,
+            "id": 1202,
             "lines": {
                 "NL": {
                     "Netherlands-France by Vy": [
@@ -20609,7 +20623,7 @@
             "type": "jct",
             "x": 280,
             "z": -10856,
-            "id": 1202,
+            "id": 1203,
             "lines": {
                 "NL": {
                     "Netherlands-France by Vy": [
@@ -20623,7 +20637,7 @@
             "name": "Valdeluna",
             "x": -1655.5,
             "z": -8473.5,
-            "id": 1203,
+            "id": 1204,
             "lines": {
                 "Renfe": {
                     "Renfe by Vy": [
@@ -20637,7 +20651,7 @@
             "name": "Jaen",
             "x": -1301.5,
             "z": -6478.5,
-            "id": 1204,
+            "id": 1205,
             "lines": {
                 "Renfe": {
                     "Renfe by Vy": [
@@ -20651,7 +20665,7 @@
             "name": "Xanadu",
             "x": -2167.5,
             "z": -6280.5,
-            "id": 1205,
+            "id": 1206,
             "lines": {
                 "Renfe": {
                     "Renfe by Vy": [
@@ -20665,7 +20679,7 @@
             "name": "Valencia",
             "x": -344.5,
             "z": -6923.5,
-            "id": 1206,
+            "id": 1207,
             "lines": {
                 "Renfe": {
                     "Renfe by Vy": [
@@ -20679,7 +20693,7 @@
             "name": "Benidorm",
             "x": -170.5,
             "z": -6682.5,
-            "id": 1207,
+            "id": 1208,
             "lines": {
                 "Renfe": {
                     "Renfe by Vy": [
@@ -20693,7 +20707,7 @@
             "name": "Cadiz",
             "x": -2212.5,
             "z": -5752.5,
-            "id": 1208,
+            "id": 1209,
             "lines": {
                 "Renfe": {
                     "Renfe by Vy": [
@@ -20707,7 +20721,7 @@
             "name": "Alcaudete",
             "x": -1454.5,
             "z": -6064.5,
-            "id": 1209,
+            "id": 1210,
             "lines": {
                 "Renfe": {
                     "Renfe by Vy": [
@@ -20721,7 +20735,7 @@
             "name": "Toledo International",
             "x": -1328.5,
             "z": -7095.5,
-            "id": 1210,
+            "id": 1211,
             "lines": {
                 "Renfe": {
                     "Renfe by Vy": [
@@ -20735,7 +20749,7 @@
             "name": "La Mancha",
             "x": -1016.5,
             "z": -6472.5,
-            "id": 1211,
+            "id": 1212,
             "lines": {
                 "Renfe": {
                     "Renfe by Vy": [
@@ -20750,7 +20764,7 @@
             "type": "jct",
             "x": -3662.5,
             "z": -7863.5,
-            "id": 1212,
+            "id": 1213,
             "lines": {
                 "Renfe": {
                     "Renfe by Vy": [
@@ -20764,7 +20778,7 @@
             "name": "Caceres",
             "x": -2115.5,
             "z": -6777.5,
-            "id": 1213,
+            "id": 1214,
             "lines": {
                 "Renfe": {
                     "Renfe by Vy": [
@@ -20781,7 +20795,7 @@
             "z": -8467.5,
             "y1": 0.0,
             "y2": 90.0,
-            "id": 1214,
+            "id": 1215,
             "lines": {
                 "Renfe": {
                     "Renfe by Vy": [
@@ -20798,7 +20812,7 @@
             "z": -8472.5,
             "y1": 0.0,
             "y2": 90.0,
-            "id": 1215,
+            "id": 1216,
             "lines": {
                 "Renfe": {
                     "Renfe by Vy": [
@@ -20815,7 +20829,7 @@
             "z": -8023.5,
             "y1": -63.0,
             "y2": 90.0,
-            "id": 1216,
+            "id": 1217,
             "lines": {
                 "Renfe": {
                     "Renfe by Vy": [
@@ -20832,7 +20846,7 @@
             "z": -6767.5,
             "y1": 0.0,
             "y2": 90.0,
-            "id": 1217,
+            "id": 1218,
             "lines": {
                 "Renfe": {
                     "Renfe by Vy": [
@@ -20849,7 +20863,7 @@
             "z": -7015.5,
             "y1": -63.0,
             "y2": 90.0,
-            "id": 1218,
+            "id": 1219,
             "lines": {
                 "Renfe": {
                     "Renfe by Vy": [
@@ -20866,7 +20880,7 @@
             "z": -6518.5,
             "y1": -63.0,
             "y2": 90.0,
-            "id": 1219,
+            "id": 1220,
             "lines": {
                 "Renfe": {
                     "Renfe by Vy": [
@@ -20883,7 +20897,7 @@
             "z": -5752.5,
             "y1": -63.0,
             "y2": 90.0,
-            "id": 1220,
+            "id": 1221,
             "lines": {
                 "Renfe": {
                     "Renfe by Vy": [
@@ -20900,7 +20914,7 @@
             "z": -6110.5,
             "y1": -63.0,
             "y2": 90.0,
-            "id": 1221,
+            "id": 1222,
             "lines": {
                 "Renfe": {
                     "Renfe by Vy": [
@@ -20914,7 +20928,7 @@
             "name": "Piana Piemontese",
             "x": 2890,
             "z": -9127,
-            "id": 1222,
+            "id": 1223,
             "lines": {
                 "PPI": {
                     "A4": [
@@ -20929,7 +20943,7 @@
             "type": "jct",
             "x": 2890,
             "z": -9179,
-            "id": 1223,
+            "id": 1224,
             "lines": {
                 "PPI": {
                     "A4": [
@@ -20947,7 +20961,7 @@
             "name": "Turin",
             "x": 2890,
             "z": -9307,
-            "id": 1224,
+            "id": 1225,
             "lines": {
                 "PPI": {
                     "A4": [
@@ -20961,7 +20975,7 @@
             "name": "Swisspebbles",
             "x": 2890,
             "z": -9511,
-            "id": 1225,
+            "id": 1226,
             "lines": {
                 "PPI": {
                     "A4": [
@@ -20975,7 +20989,7 @@
             "name": "Bellinzona",
             "x": 2999,
             "z": -9585,
-            "id": 1226,
+            "id": 1227,
             "lines": {
                 "PPI": {
                     "A4": [
@@ -20990,7 +21004,7 @@
             "type": "jct",
             "x": 3085,
             "z": -9540.5,
-            "id": 1227,
+            "id": 1228,
             "lines": {
                 "PPI": {
                     "A4": [
@@ -21008,7 +21022,7 @@
             "name": "Ticino",
             "x": 3200,
             "z": -9566.5,
-            "id": 1228,
+            "id": 1229,
             "lines": {
                 "PPI": {
                     "A4": [
@@ -21022,7 +21036,7 @@
             "name": "Benevia",
             "x": 2806,
             "z": -9117,
-            "id": 1229,
+            "id": 1230,
             "lines": {
                 "PPI": {
                     "SS28": [
@@ -21036,7 +21050,7 @@
             "name": "Padania / Milan",
             "x": 3064.5,
             "z": -9435.5,
-            "id": 1230,
+            "id": 1231,
             "lines": {
                 "PPI": {
                     "A8": [
@@ -21050,7 +21064,7 @@
             "name": "Gran Santiago",
             "x": -25398.5,
             "z": 20418.5,
-            "id": 1231,
+            "id": 1232,
             "lines": {
                 "SAR (South American Railways)": {
                     "A25": [
@@ -21064,7 +21078,7 @@
             "name": "Vape Nation",
             "x": -25399.5,
             "z": 21997.5,
-            "id": 1232,
+            "id": 1233,
             "lines": {
                 "SAR (South American Railways)": {
                     "A25": [
@@ -21078,7 +21092,7 @@
             "name": "Bachpendeinte",
             "x": -25399.5,
             "z": 24058.5,
-            "id": 1233,
+            "id": 1234,
             "lines": {
                 "SAR (South American Railways)": {
                     "A25": [
@@ -21092,7 +21106,7 @@
             "name": "Chelenko",
             "x": -25398.5,
             "z": 26042.5,
-            "id": 1234,
+            "id": 1235,
             "lines": {
                 "SAR (South American Railways)": {
                     "A25": [
@@ -21106,7 +21120,7 @@
             "name": "Urshilaku",
             "x": -25399.5,
             "z": 29430.5,
-            "id": 1235,
+            "id": 1236,
             "lines": {
                 "SAR (South American Railways)": {
                     "A25": [
@@ -21120,7 +21134,7 @@
             "name": "Tarzania",
             "x": -25399.5,
             "z": 8377.5,
-            "id": 1236,
+            "id": 1237,
             "lines": {
                 "SAR (South American Railways)": {
                     "A25": [
@@ -21134,7 +21148,7 @@
             "name": "Silver",
             "x": -25399.5,
             "z": 9183.5,
-            "id": 1237,
+            "id": 1238,
             "lines": {
                 "SAR (South American Railways)": {
                     "A25": [
@@ -21148,7 +21162,7 @@
             "name": "Exultia",
             "x": -25399.5,
             "z": 13884.5,
-            "id": 1238,
+            "id": 1239,
             "lines": {
                 "SAR (South American Railways)": {
                     "A25": [
@@ -21162,7 +21176,7 @@
             "name": "Haule",
             "x": -25774.5,
             "z": 21063.5,
-            "id": 1239,
+            "id": 1240,
             "lines": {
                 "SAR (South American Railways)": {
                     "A64": [
@@ -21176,7 +21190,7 @@
             "name": "Buenos Aires",
             "x": -21140.5,
             "z": 21301.5,
-            "id": 1240,
+            "id": 1241,
             "lines": {
                 "SAR (South American Railways)": {
                     "A66": [
@@ -21190,7 +21204,7 @@
             "name": "Rosario",
             "x": -21838.5,
             "z": 20260.5,
-            "id": 1241,
+            "id": 1242,
             "lines": {
                 "SAR ( South America Railways )": {
                     "A45": [
@@ -21204,7 +21218,7 @@
             "name": "Renault",
             "x": -22272.5,
             "z": 16811.5,
-            "id": 1242,
+            "id": 1243,
             "lines": {
                 "SAR ( South America Railways )": {
                     "A45": [
@@ -21218,7 +21232,7 @@
             "name": "Concon",
             "x": -25621.5,
             "z": 20260.5,
-            "id": 1243,
+            "id": 1244,
             "lines": {
                 "SAR ( South America Railways )": {
                     "A60": [
@@ -21232,7 +21246,7 @@
             "name": "La Llanura",
             "x": -22739.5,
             "z": 20348.5,
-            "id": 1244,
+            "id": 1245,
             "lines": {
                 "SAR ( South America Railways )": {
                     "A39": [
@@ -21246,7 +21260,7 @@
             "name": "Asuncion",
             "x": -21139.5,
             "z": 21863.5,
-            "id": 1245,
+            "id": 1246,
             "lines": {
                 "SAR ( South America Railways )": {
                     "A49": [
@@ -21260,7 +21274,7 @@
             "name": "Antofagasta",
             "x": -25264.5,
             "z": 16611.5,
-            "id": 1246,
+            "id": 1247,
             "lines": {
                 "SAR ( South America Railways )": {
                     "A52": [
@@ -21274,7 +21288,7 @@
             "name": "Puerto Darwin",
             "x": -26459.5,
             "z": 24597.5,
-            "id": 1247,
+            "id": 1248,
             "lines": {
                 "SAR ( South America Railways )": {
                     "A80": [
@@ -21288,7 +21302,7 @@
             "name": "Spoon Ville",
             "x": -25551.5,
             "z": 26730.5,
-            "id": 1248,
+            "id": 1249,
             "lines": {
                 "SAR ( South America Railways )": {
                     "A86": [
@@ -21302,7 +21316,7 @@
             "name": "Bariloche",
             "x": -25488.5,
             "z": 23631.5,
-            "id": 1249,
+            "id": 1250,
             "lines": {
                 "SAR ( South America Railways )": {
                     "A86": [
@@ -21316,7 +21330,7 @@
             "name": "Puerto Bandera",
             "x": -26055.5,
             "z": 27702.5,
-            "id": 1250,
+            "id": 1251,
             "lines": {
                 "SAR ( South America Railways )": {
                     "A88": [
@@ -21330,7 +21344,7 @@
             "name": "San Sebastian",
             "x": -24614.5,
             "z": 29074.5,
-            "id": 1251,
+            "id": 1252,
             "lines": {
                 "SAR ( South America Railways )": {
                     "A94": [
@@ -21345,7 +21359,7 @@
             "x": 16068,
             "z": -7016.5,
             "lines": {},
-            "id": 1252
+            "id": 1253
         },
         {
             "name": "Versailles JCT",
@@ -21365,7 +21379,7 @@
                     ]
                 ]
             ],
-            "id": 1253
+            "id": 1254
         }
     ],
     "lines": {
@@ -36899,423 +36913,6 @@
                     }
                 }
             },
-            "Denmark": {
-                "prefix": "",
-                "code": "DK",
-                "color": "d21034",
-                "y": -63.0,
-                "branches": {
-                    "Main line": {
-                        "vertices": [
-                            [
-                                4237.5,
-                                -14322.5
-                            ],
-                            [
-                                4237.5,
-                                -14385.5
-                            ],
-                            [
-                                4233.5,
-                                -14385.5
-                            ],
-                            [
-                                4231.5,
-                                -14385.5
-                            ],
-                            [
-                                4229.5,
-                                -14385.5
-                            ],
-                            [
-                                4229.5,
-                                -14477.5
-                            ],
-                            [
-                                4228.5,
-                                -14477.5
-                            ],
-                            [
-                                4228.0,
-                                -15236.0
-                            ],
-                            [
-                                3423.0,
-                                -15236.0
-                            ],
-                            [
-                                3423.0,
-                                -16017.0
-                            ],
-                            [
-                                3373.0,
-                                -16017.0
-                            ],
-                            [
-                                3373.0,
-                                -16019.0
-                            ],
-                            [
-                                3329.0,
-                                -16019.0
-                            ],
-                            [
-                                3329.0,
-                                -16117.0
-                            ],
-                            [
-                                3333.0,
-                                -16117.0
-                            ],
-                            [
-                                3333.0,
-                                -16023.0
-                            ],
-                            [
-                                3392.0,
-                                -16023.0
-                            ],
-                            [
-                                3392.0,
-                                -16021.0
-                            ],
-                            [
-                                3427.0,
-                                -16021.0
-                            ],
-                            [
-                                3427.0,
-                                -15240.0
-                            ],
-                            [
-                                4232.5,
-                                -15240.5
-                            ],
-                            [
-                                4232.5,
-                                -14477.5
-                            ],
-                            [
-                                4233.5,
-                                -14477.5
-                            ],
-                            [
-                                4233.5,
-                                -14385.5
-                            ]
-                        ],
-                        "stations": [
-                            1096,
-                            1097,
-                            [
-                                1098,
-                                "Gothenburg branch"
-                            ],
-                            1099,
-                            1100,
-                            1101,
-                            1102,
-                            1103
-                        ]
-                    },
-                    "Main line Line 2": {
-                        "vertices": [
-                            [
-                                4229.5,
-                                -14385.5
-                            ],
-                            [
-                                4229.5,
-                                -14299.5
-                            ],
-                            [
-                                4229.5,
-                                -14295.5
-                            ],
-                            [
-                                4233.5,
-                                -14295.5
-                            ],
-                            [
-                                4233.5,
-                                -14299.5
-                            ],
-                            [
-                                4233.5,
-                                -14322.5
-                            ],
-                            [
-                                4233.5,
-                                -14344.5
-                            ],
-                            [
-                                4237.5,
-                                -14348.5
-                            ]
-                        ],
-                        "stations": []
-                    },
-                    "Main line Line 3": {
-                        "vertices": [
-                            [
-                                4233.5,
-                                -14299.5
-                            ],
-                            [
-                                4229.5,
-                                -14299.5
-                            ],
-                            [
-                                4227.5,
-                                -14299.5
-                            ],
-                            [
-                                4225.5,
-                                -14297.5
-                            ],
-                            [
-                                3956.5,
-                                -14297.5
-                            ],
-                            [
-                                3956.5,
-                                -14218.5
-                            ],
-                            [
-                                3398.5,
-                                -14218.5
-                            ],
-                            [
-                                3398.5,
-                                -13689.5
-                            ],
-                            [
-                                3398.5,
-                                -13685.5
-                            ],
-                            [
-                                3022.5,
-                                -13685.5
-                            ],
-                            [
-                                3021.5,
-                                -13684.5
-                            ],
-                            [
-                                2231.5,
-                                -13684.5
-                            ]
-                        ],
-                        "stations": []
-                    },
-                    "Main line Line 4": {
-                        "vertices": [
-                            [
-                                3498.5,
-                                -13354.5
-                            ],
-                            [
-                                3498.5,
-                                -13642.5
-                            ],
-                            [
-                                3465.5,
-                                -13642.5
-                            ],
-                            [
-                                3465.5,
-                                -13689.5
-                            ],
-                            [
-                                3404.5,
-                                -13689.5
-                            ],
-                            [
-                                3398.5,
-                                -13689.5
-                            ],
-                            [
-                                3022.5,
-                                -13689.5
-                            ],
-                            [
-                                3021.5,
-                                -13690.5
-                            ],
-                            [
-                                2225.5,
-                                -13690.5
-                            ]
-                        ],
-                        "stations": []
-                    },
-                    "Main line Line 5": {
-                        "vertices": [
-                            [
-                                4229.5,
-                                -14295.5
-                            ],
-                            [
-                                4225.5,
-                                -14295.5
-                            ],
-                            [
-                                4222.5,
-                                -14293.5
-                            ],
-                            [
-                                3960.5,
-                                -14293.5
-                            ],
-                            [
-                                3960.5,
-                                -14214.5
-                            ],
-                            [
-                                3402.5,
-                                -14214.5
-                            ],
-                            [
-                                3404.5,
-                                -13689.5
-                            ],
-                            [
-                                3404.5,
-                                -13685.5
-                            ],
-                            [
-                                3461.5,
-                                -13685.5
-                            ],
-                            [
-                                3461.5,
-                                -13638.5
-                            ],
-                            [
-                                3494.5,
-                                -13638.5
-                            ],
-                            [
-                                3494.5,
-                                -13354.5
-                            ]
-                        ],
-                        "stations": []
-                    },
-                    "Main line Line 6": {
-                        "vertices": [
-                            [
-                                4233.5,
-                                -14329.5
-                            ],
-                            [
-                                4229.5,
-                                -14325.5
-                            ]
-                        ],
-                        "stations": []
-                    },
-                    "Main line Line 7": {
-                        "vertices": [
-                            [
-                                3404.5,
-                                -13685.5
-                            ],
-                            [
-                                3398.5,
-                                -13685.5
-                            ]
-                        ],
-                        "stations": []
-                    },
-                    "Main line Line 8": {
-                        "vertices": [
-                            [
-                                4233.5,
-                                -14344.5
-                            ],
-                            [
-                                4231.5,
-                                -14346.5
-                            ],
-                            [
-                                4231.5,
-                                -14385.5
-                            ]
-                        ],
-                        "stations": []
-                    },
-                    "Gothenburg branch": {
-                        "vertices": [
-                            [
-                                4181.0,
-                                -15236.0
-                            ],
-                            [
-                                4181.0,
-                                -15435.0
-                            ],
-                            [
-                                4277.0,
-                                -15435.0
-                            ],
-                            [
-                                4277.0,
-                                -15433.0
-                            ],
-                            [
-                                4277.0,
-                                -15431.0
-                            ],
-                            [
-                                4185.0,
-                                -15431.0
-                            ],
-                            [
-                                4185.0,
-                                -15236.0
-                            ]
-                        ],
-                        "stations": [
-                            [
-                                1098,
-                                "Main line"
-                            ],
-                            1104
-                        ]
-                    },
-                    "Gothenburg branch Line 2": {
-                        "vertices": [
-                            [
-                                4277.0,
-                                -15433.0
-                            ],
-                            [
-                                4281.0,
-                                -15433.0
-                            ],
-                            [
-                                4277.0,
-                                -15433.0
-                            ]
-                        ],
-                        "stations": []
-                    },
-                    "Gothenburg branch Line 3": {
-                        "vertices": [
-                            [
-                                4185.0,
-                                -15431.0
-                            ],
-                            [
-                                4185.0,
-                                -15431.0
-                            ]
-                        ],
-                        "stations": []
-                    }
-                }
-            },
             "Denmark-PLC": {
                 "prefix": "",
                 "code": "DK-PL",
@@ -37358,9 +36955,9 @@
                             ]
                         ],
                         "stations": [
-                            1100,
-                            1105,
-                            1106
+                            1096,
+                            1097,
+                            1098
                         ]
                     },
                     "Main line Line 2": {
@@ -37453,9 +37050,9 @@
                         ],
                         "stations": [
                             710,
-                            1107,
-                            1108,
-                            1109
+                            1099,
+                            1100,
+                            1101
                         ]
                     },
                     "Main line Line 2": {
@@ -37631,11 +37228,11 @@
                             ]
                         ],
                         "stations": [
-                            1110,
-                            1111,
-                            1112,
+                            1102,
+                            1103,
+                            1104,
                             163,
-                            1113
+                            1105
                         ]
                     }
                 }
@@ -37674,19 +37271,19 @@
                             ]
                         ],
                         "stations": [
-                            1114,
-                            1115,
-                            1116,
+                            1106,
+                            1107,
+                            1108,
                             1009,
-                            1117,
-                            1118,
+                            1109,
+                            1110,
                             [
-                                1119,
+                                1111,
                                 "Fronningen branch"
                             ],
                             1010,
-                            1120,
-                            1121
+                            1112,
+                            1113
                         ]
                     },
                     "Fronningen branch": {
@@ -37702,10 +37299,10 @@
                         ],
                         "stations": [
                             [
-                                1119,
+                                1111,
                                 "Main line"
                             ],
-                            1122
+                            1114
                         ]
                     }
                 }
@@ -37768,13 +37365,13 @@
                             ]
                         ],
                         "stations": [
-                            1123,
+                            1115,
                             [
-                                1124,
+                                1116,
                                 "2nd line"
                             ],
                             [
-                                1125,
+                                1117,
                                 "2nd line"
                             ],
                             [
@@ -37782,10 +37379,10 @@
                                 "2nd line"
                             ],
                             [
-                                1126,
+                                1118,
                                 "2nd line"
                             ],
-                            1127
+                            1119
                         ]
                     },
                     "2nd line": {
@@ -37828,13 +37425,13 @@
                             ]
                         ],
                         "stations": [
-                            1128,
+                            1120,
                             [
-                                1124,
+                                1116,
                                 "1st line"
                             ],
                             [
-                                1125,
+                                1117,
                                 "1st line"
                             ],
                             [
@@ -37842,10 +37439,10 @@
                                 "1st line"
                             ],
                             [
-                                1126,
+                                1118,
                                 "1st line"
                             ],
-                            1129
+                            1121
                         ]
                     },
                     "2nd line Line 2": {
@@ -37878,10 +37475,10 @@
                         ],
                         "stations": [
                             [
-                                1124,
+                                1116,
                                 "1st line"
                             ],
-                            1130
+                            1122
                         ]
                     }
                 }
@@ -38003,11 +37600,11 @@
                                 "Östersund branch"
                             ],
                             [
-                                1131,
+                                1123,
                                 "Östersund branch"
                             ],
-                            1132,
-                            1133
+                            1124,
+                            1125
                         ]
                     },
                     "Main line Line 2": {
@@ -38123,10 +37720,10 @@
                                 "Main line"
                             ],
                             [
-                                1131,
+                                1123,
                                 "Main line"
                             ],
-                            1134
+                            1126
                         ]
                     },
                     "Östersund branch Line 2": {
@@ -38241,13 +37838,13 @@
                         ],
                         "stations": [
                             1076,
-                            1135,
-                            1108,
-                            1136,
-                            1137,
-                            1138,
-                            1139,
-                            1140
+                            1127,
+                            1100,
+                            1128,
+                            1129,
+                            1130,
+                            1131,
+                            1132
                         ]
                     },
                     "Main line Line 2": {
@@ -38380,19 +37977,19 @@
                                 1055,
                                 "Oslo-Ed Bypass"
                             ],
-                            1141,
-                            1142,
-                            1143,
-                            1144,
-                            1145,
-                            1146,
-                            1147,
-                            1148,
+                            1133,
+                            1134,
+                            1135,
+                            1136,
+                            1137,
+                            1138,
+                            1139,
+                            1140,
                             [
-                                1149,
+                                1141,
                                 "Drottningstad branch"
                             ],
-                            1150
+                            1142
                         ]
                     },
                     "Main line Line 2": {
@@ -38643,10 +38240,10 @@
                         ],
                         "stations": [
                             [
-                                1151,
+                                1143,
                                 "Oslo-Ed Bypass"
                             ],
-                            1104,
+                            1144,
                             831
                         ]
                     },
@@ -38742,7 +38339,7 @@
                             ],
                             1087,
                             [
-                                1151,
+                                1143,
                                 "Gothenburg line"
                             ]
                         ]
@@ -38764,10 +38361,10 @@
                         ],
                         "stations": [
                             [
-                                1149,
+                                1141,
                                 "Main line"
                             ],
-                            1152
+                            1145
                         ]
                     },
                     "Drottningstad branch Line 2": {
@@ -38840,8 +38437,8 @@
                             ]
                         ],
                         "stations": [
-                            1153,
-                            1154
+                            1146,
+                            1147
                         ]
                     },
                     "Oslo-Gothenburg Line 2": {
@@ -38879,6 +38476,408 @@
                             [
                                 4346.0,
                                 -15425.5
+                            ]
+                        ],
+                        "stations": []
+                    }
+                }
+            },
+            "Denmark": {
+                "prefix": "",
+                "code": "DK",
+                "color": "d21034",
+                "y": -63.0,
+                "branches": {
+                    "Main line": {
+                        "vertices": [
+                            [
+                                4237.5,
+                                -14322.5
+                            ],
+                            [
+                                4237.5,
+                                -14385.5
+                            ],
+                            [
+                                4233.5,
+                                -14385.5
+                            ],
+                            [
+                                4231.5,
+                                -14385.5
+                            ],
+                            [
+                                4229.5,
+                                -14385.5
+                            ],
+                            [
+                                4229.5,
+                                -14477.5
+                            ],
+                            [
+                                4228.5,
+                                -14477.5
+                            ],
+                            [
+                                4228.0,
+                                -15236.0
+                            ],
+                            [
+                                3423.0,
+                                -15236.0
+                            ],
+                            [
+                                3423.0,
+                                -16017.0
+                            ],
+                            [
+                                3373.0,
+                                -16017.0
+                            ],
+                            [
+                                3373.0,
+                                -16019.0
+                            ],
+                            [
+                                3329.0,
+                                -16019.0
+                            ],
+                            [
+                                3329.0,
+                                -16117.0
+                            ],
+                            [
+                                3333.0,
+                                -16117.0
+                            ],
+                            [
+                                3333.0,
+                                -16023.0
+                            ],
+                            [
+                                3392.0,
+                                -16023.0
+                            ],
+                            [
+                                3392.0,
+                                -16021.0
+                            ],
+                            [
+                                3427.0,
+                                -16021.0
+                            ],
+                            [
+                                3427.0,
+                                -15240.0
+                            ],
+                            [
+                                4232.5,
+                                -15240.5
+                            ],
+                            [
+                                4232.5,
+                                -14477.5
+                            ],
+                            [
+                                4233.5,
+                                -14477.5
+                            ],
+                            [
+                                4233.5,
+                                -14385.5
+                            ]
+                        ],
+                        "stations": [
+                            1148,
+                            1149,
+                            [
+                                1150,
+                                "Gothenburg branch"
+                            ],
+                            1151,
+                            1096,
+                            1152,
+                            1153,
+                            1154,
+                            1155
+                        ]
+                    },
+                    "Main line Line 2": {
+                        "vertices": [
+                            [
+                                4229.5,
+                                -14385.5
+                            ],
+                            [
+                                4229.5,
+                                -14299.5
+                            ],
+                            [
+                                4229.5,
+                                -14295.5
+                            ],
+                            [
+                                4233.5,
+                                -14295.5
+                            ],
+                            [
+                                4233.5,
+                                -14299.5
+                            ],
+                            [
+                                4233.5,
+                                -14322.5
+                            ],
+                            [
+                                4233.5,
+                                -14344.5
+                            ],
+                            [
+                                4237.5,
+                                -14348.5
+                            ]
+                        ],
+                        "stations": []
+                    },
+                    "Main line Line 3": {
+                        "vertices": [
+                            [
+                                4233.5,
+                                -14299.5
+                            ],
+                            [
+                                4229.5,
+                                -14299.5
+                            ],
+                            [
+                                4227.5,
+                                -14299.5
+                            ],
+                            [
+                                4225.5,
+                                -14297.5
+                            ],
+                            [
+                                3956.5,
+                                -14297.5
+                            ],
+                            [
+                                3956.5,
+                                -14218.5
+                            ],
+                            [
+                                3398.5,
+                                -14218.5
+                            ],
+                            [
+                                3398.5,
+                                -13689.5
+                            ],
+                            [
+                                3398.5,
+                                -13685.5
+                            ],
+                            [
+                                3022.5,
+                                -13685.5
+                            ],
+                            [
+                                3021.5,
+                                -13684.5
+                            ],
+                            [
+                                2231.5,
+                                -13684.5
+                            ]
+                        ],
+                        "stations": []
+                    },
+                    "Main line Line 4": {
+                        "vertices": [
+                            [
+                                3498.5,
+                                -13354.5
+                            ],
+                            [
+                                3498.5,
+                                -13689.5
+                            ],
+                            [
+                                3404.5,
+                                -13689.5
+                            ],
+                            [
+                                3398.5,
+                                -13689.5
+                            ],
+                            [
+                                3022.5,
+                                -13689.5
+                            ],
+                            [
+                                3021.5,
+                                -13690.5
+                            ],
+                            [
+                                2225.5,
+                                -13690.5
+                            ]
+                        ],
+                        "stations": []
+                    },
+                    "Main line Line 5": {
+                        "vertices": [
+                            [
+                                4229.5,
+                                -14295.5
+                            ],
+                            [
+                                4225.5,
+                                -14295.5
+                            ],
+                            [
+                                4222.5,
+                                -14293.5
+                            ],
+                            [
+                                3960.5,
+                                -14293.5
+                            ],
+                            [
+                                3960.5,
+                                -14214.5
+                            ],
+                            [
+                                3402.5,
+                                -14214.5
+                            ],
+                            [
+                                3404.5,
+                                -13689.5
+                            ],
+                            [
+                                3404.5,
+                                -13685.5
+                            ],
+                            [
+                                3494.5,
+                                -13685.5
+                            ],
+                            [
+                                3494.5,
+                                -13354.5
+                            ]
+                        ],
+                        "stations": []
+                    },
+                    "Main line Line 6": {
+                        "vertices": [
+                            [
+                                4233.5,
+                                -14329.5
+                            ],
+                            [
+                                4229.5,
+                                -14325.5
+                            ]
+                        ],
+                        "stations": []
+                    },
+                    "Main line Line 7": {
+                        "vertices": [
+                            [
+                                3404.5,
+                                -13685.5
+                            ],
+                            [
+                                3398.5,
+                                -13685.5
+                            ]
+                        ],
+                        "stations": []
+                    },
+                    "Main line Line 8": {
+                        "vertices": [
+                            [
+                                4233.5,
+                                -14344.5
+                            ],
+                            [
+                                4231.5,
+                                -14346.5
+                            ],
+                            [
+                                4231.5,
+                                -14385.5
+                            ]
+                        ],
+                        "stations": []
+                    },
+                    "Gothenburg branch": {
+                        "vertices": [
+                            [
+                                4181.0,
+                                -15236.0
+                            ],
+                            [
+                                4181.0,
+                                -15435.0
+                            ],
+                            [
+                                4277.0,
+                                -15435.0
+                            ],
+                            [
+                                4277.0,
+                                -15433.0
+                            ],
+                            [
+                                4277.0,
+                                -15431.0
+                            ],
+                            [
+                                4185.0,
+                                -15431.0
+                            ],
+                            [
+                                4185.0,
+                                -15236.0
+                            ]
+                        ],
+                        "stations": [
+                            [
+                                1150,
+                                "Main line"
+                            ],
+                            1144
+                        ]
+                    },
+                    "Gothenburg branch Line 2": {
+                        "vertices": [
+                            [
+                                4277.0,
+                                -15433.0
+                            ],
+                            [
+                                4281.0,
+                                -15433.0
+                            ],
+                            [
+                                4277.0,
+                                -15433.0
+                            ]
+                        ],
+                        "stations": []
+                    },
+                    "Gothenburg branch Line 3": {
+                        "vertices": [
+                            [
+                                4185.0,
+                                -15431.0
+                            ],
+                            [
+                                4185.0,
+                                -15431.0
                             ]
                         ],
                         "stations": []
@@ -38933,9 +38932,9 @@
                             ]
                         ],
                         "stations": [
-                            1155,
                             1156,
-                            1157
+                            1157,
+                            1158
                         ]
                     }
                 }
@@ -38966,8 +38965,8 @@
                             ]
                         ],
                         "stations": [
-                            1158,
-                            1159
+                            1159,
+                            1160
                         ]
                     }
                 }
@@ -39053,23 +39052,23 @@
                             ]
                         ],
                         "stations": [
-                            1160,
+                            1161,
                             [
-                                1161,
+                                1162,
                                 "Jezzine branch"
                             ],
-                            1162,
+                            1163,
                             [
-                                1163,
+                                1164,
                                 "Aram branch"
                             ],
-                            1164,
+                            1165,
                             [
-                                1165,
+                                1166,
                                 "Euphrates branch"
                             ],
-                            1166,
-                            1167
+                            1167,
+                            1168
                         ]
                     },
                     "Jezzine branch": {
@@ -39085,10 +39084,10 @@
                         ],
                         "stations": [
                             [
-                                1161,
+                                1162,
                                 "Main line"
                             ],
-                            1168
+                            1169
                         ]
                     },
                     "Aram branch": {
@@ -39104,10 +39103,10 @@
                         ],
                         "stations": [
                             [
-                                1163,
+                                1164,
                                 "Main line"
                             ],
-                            1169
+                            1170
                         ]
                     },
                     "Euphrates branch": {
@@ -39123,10 +39122,10 @@
                         ],
                         "stations": [
                             [
-                                1165,
+                                1166,
                                 "Main line"
                             ],
-                            1170
+                            1171
                         ]
                     }
                 }
@@ -39161,10 +39160,10 @@
                             ]
                         ],
                         "stations": [
-                            1160,
-                            1171,
+                            1161,
                             1172,
-                            1173
+                            1173,
+                            1174
                         ]
                     }
                 }
@@ -39222,18 +39221,18 @@
                         ],
                         "stations": [
                             [
-                                1174,
+                                1175,
                                 "Anapa branch"
                             ],
                             [
-                                1175,
+                                1176,
                                 "Abzakh branch"
                             ],
                             [
-                                1176,
+                                1177,
                                 "Maykop branch"
                             ],
-                            1177
+                            1178
                         ]
                     },
                     "Anapa branch": {
@@ -39250,7 +39249,7 @@
                         ],
                         "stations": [
                             [
-                                1174,
+                                1175,
                                 "Main line"
                             ]
                         ]
@@ -39268,7 +39267,7 @@
                         ],
                         "stations": [
                             [
-                                1175,
+                                1176,
                                 "Main line"
                             ]
                         ]
@@ -39286,10 +39285,10 @@
                         ],
                         "stations": [
                             [
-                                1176,
+                                1177,
                                 "Main line"
                             ],
-                            1178
+                            1179
                         ]
                     }
                 }
@@ -39313,11 +39312,11 @@
                         ],
                         "stations": [
                             [
-                                1179,
+                                1180,
                                 "North connector branch"
                             ],
-                            1180,
-                            1181
+                            1181,
+                            1182
                         ]
                     },
                     "North connector branch": {
@@ -39332,9 +39331,9 @@
                             ]
                         ],
                         "stations": [
-                            1177,
+                            1178,
                             [
-                                1179,
+                                1180,
                                 "Main line"
                             ]
                         ]
@@ -39383,12 +39382,12 @@
                             ]
                         ],
                         "stations": [
-                            1182,
+                            1183,
                             [
-                                1183,
+                                1184,
                                 "Nicaea branch"
                             ],
-                            1184
+                            1185
                         ]
                     },
                     "Nicaea branch": {
@@ -39404,7 +39403,7 @@
                         ],
                         "stations": [
                             [
-                                1183,
+                                1184,
                                 "Main line"
                             ]
                         ]
@@ -39432,19 +39431,19 @@
                             ]
                         ],
                         "stations": [
-                            1185,
                             1186,
                             1187,
+                            1188,
                             [
-                                1188,
+                                1189,
                                 "Newport branch"
                             ],
                             [
-                                1189,
+                                1190,
                                 "Prince Edward branch"
                             ],
                             [
-                                1190,
+                                1191,
                                 "Maine branch"
                             ]
                         ]
@@ -39462,12 +39461,12 @@
                         ],
                         "stations": [
                             [
-                                1189,
+                                1190,
                                 "Main line"
                             ],
-                            1191,
+                            1192,
                             [
-                                1192,
+                                1193,
                                 "St Lawrence branch"
                             ]
                         ]
@@ -39485,11 +39484,11 @@
                         ],
                         "stations": [
                             [
-                                1192,
+                                1193,
                                 "Prince Edward branch"
                             ],
                             [
-                                1193,
+                                1194,
                                 "Maine branch"
                             ]
                         ]
@@ -39507,11 +39506,11 @@
                         ],
                         "stations": [
                             [
-                                1193,
+                                1194,
                                 "St Lawrence branch"
                             ],
                             [
-                                1190,
+                                1191,
                                 "Main line"
                             ]
                         ]
@@ -39537,10 +39536,10 @@
                         ],
                         "stations": [
                             [
-                                1188,
+                                1189,
                                 "Main line"
                             ],
-                            1194,
+                            1195,
                             634
                         ]
                     }
@@ -39579,7 +39578,7 @@
                         ],
                         "stations": [
                             79,
-                            1195
+                            1196
                         ]
                     }
                 }
@@ -39721,13 +39720,13 @@
                         ],
                         "stations": [
                             1092,
-                            1196,
                             1197,
                             1198,
                             1199,
                             1200,
                             1201,
-                            1202
+                            1202,
+                            1203
                         ]
                     },
                     "Main line Line 2": {
@@ -39851,7 +39850,6 @@
                             ]
                         ],
                         "stations": [
-                            1203,
                             1204,
                             1205,
                             1206,
@@ -39869,7 +39867,8 @@
                             1218,
                             1219,
                             1220,
-                            1221
+                            1221,
+                            1222
                         ]
                     },
                     "Main Line 2": {
@@ -40650,13 +40649,13 @@
                             ]
                         ],
                         "stations": [
-                            1222,
                             1223,
                             1224,
                             1225,
                             1226,
                             1227,
-                            1228
+                            1228,
+                            1229
                         ]
                     }
                 }
@@ -40685,8 +40684,8 @@
                             ]
                         ],
                         "stations": [
-                            1223,
-                            1229
+                            1224,
+                            1230
                         ]
                     }
                 }
@@ -40726,8 +40725,8 @@
                             ]
                         ],
                         "stations": [
-                            1227,
-                            1230
+                            1228,
+                            1231
                         ]
                     }
                 }
@@ -40752,14 +40751,14 @@
                             ]
                         ],
                         "stations": [
-                            1231,
                             1232,
                             1233,
                             1234,
                             1235,
                             1236,
                             1237,
-                            1238
+                            1238,
+                            1239
                         ]
                     }
                 }
@@ -40782,7 +40781,7 @@
                             ]
                         ],
                         "stations": [
-                            1239
+                            1240
                         ]
                     }
                 }
@@ -40805,7 +40804,7 @@
                             ]
                         ],
                         "stations": [
-                            1240
+                            1241
                         ]
                     }
                 }
@@ -40834,8 +40833,8 @@
                             ]
                         ],
                         "stations": [
-                            1241,
-                            1242
+                            1242,
+                            1243
                         ]
                     }
                 }
@@ -40858,7 +40857,7 @@
                             ]
                         ],
                         "stations": [
-                            1243
+                            1244
                         ]
                     }
                 }
@@ -40881,7 +40880,7 @@
                             ]
                         ],
                         "stations": [
-                            1244
+                            1245
                         ]
                     },
                     "Main Line 2": {
@@ -40921,7 +40920,7 @@
                             ]
                         ],
                         "stations": [
-                            1245
+                            1246
                         ]
                     }
                 }
@@ -40965,7 +40964,7 @@
                             ]
                         ],
                         "stations": [
-                            1246
+                            1247
                         ]
                     }
                 }
@@ -41009,7 +41008,7 @@
                             ]
                         ],
                         "stations": [
-                            1247
+                            1248
                         ]
                     }
                 }
@@ -41032,8 +41031,8 @@
                             ]
                         ],
                         "stations": [
-                            1248,
-                            1249
+                            1249,
+                            1250
                         ]
                     }
                 }
@@ -41056,7 +41055,7 @@
                             ]
                         ],
                         "stations": [
-                            1250
+                            1251
                         ]
                     }
                 }
@@ -41079,7 +41078,7 @@
                             ]
                         ],
                         "stations": [
-                            1251
+                            1252
                         ]
                     }
                 }
