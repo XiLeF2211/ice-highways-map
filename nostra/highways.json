@@ -10393,9 +10393,9 @@
                         "",
                         "Southbound Tube to Northbound Tube"
                     ],
-                    "Vandalia": [
+                    "City of New Orleans Spur": [
                         "",
-                        ""
+                        "Vandalia branch"
                     ]
                 }
             }
@@ -10412,9 +10412,9 @@
                         "",
                         "Southbound Tube to Northbound Tube"
                     ],
-                    "Yartville": [
+                    "City of New Orleans Spur": [
                         "",
-                        ""
+                        "Yartville branch"
                     ]
                 }
             }
@@ -10431,9 +10431,9 @@
                         "",
                         "Southbound Tube to Northbound Tube"
                     ],
-                    "Yartville": [
+                    "City of New Orleans Spur": [
                         "",
-                        ""
+                        "Yartville branch"
                     ]
                 }
             }
@@ -10483,23 +10483,23 @@
             "id": 615,
             "lines": {
                 "Amtrak": {
-                    "Vandalia": [
+                    "City of New Orleans Spur": [
                         "",
-                        ""
+                        "Vandalia branch"
                     ]
                 }
             }
         },
         {
-            "name": "Yartville",
+            "name": "Yartville, MO",
             "x": -31992,
             "z": -5828,
             "id": 616,
             "lines": {
                 "Amtrak": {
-                    "Yartville": [
+                    "City of New Orleans Spur": [
                         "",
-                        ""
+                        "Yartville branch"
                     ]
                 }
             }
@@ -11176,9 +11176,9 @@
             "id": 661,
             "lines": {
                 "Amtrak": {
-                    "Nullville": [
+                    "City of New Orleans Spur": [
                         "",
-                        ""
+                        "Nullville branch"
                     ]
                 }
             }
@@ -11190,9 +11190,9 @@
             "id": 662,
             "lines": {
                 "Amtrak": {
-                    "Nullville": [
+                    "City of New Orleans Spur": [
                         "",
-                        ""
+                        "Nullville branch"
                     ]
                 }
             }
@@ -21354,11 +21354,149 @@
             "id": 1252
         },
         {
+            "name": "America-Canada Connector Ladder",
+            "type": "elev-ew",
+            "x": -35395,
+            "z": -11476,
+            "id": 1253,
+            "lines": {
+                "Amtrak": {
+                    "Borealis": [
+                        "",
+                        "Canadian branch"
+                    ],
+					"Canadian Connector": [
+						"",
+						""
+					]
+                }
+            }
+        },
+        {
+            "name": "America to Trans-Canada HWY JCT",
+            "type": "jct",
+            "x": -35835,
+            "z": -11488,
+            "id": 1254,
+            "lines": {
+                "Amtrak": {
+					"Canadian Connector": [
+						"",
+						""
+					]
+                },
+                "Canarail": {
+                    "Trans-Canada Rail": [
+                        "",
+                        ""
+                    ]
+                }
+            }
+        },
+        {
+            "name": "Future NoLA - Sunset Limited JCT",
+            "type": "jct",
+            "x": -31663,
+            "z": -4720,
+            "id": 1255,
+            "lines": {
+                "Amtrak": {
+                    "City of New Orleans": [
+                        "",
+                        "Southbound Tube to Northbound Tube"
+                    ]
+                }
+            }
+        },
+        {
+            "name": "Oxford, MS JCT",
+            "type": "jct",
+            "x": -31663,
+            "z": -4668,
+            "id": 1256,
+            "lines": {
+                "Amtrak": {
+                    "City of New Orleans": [
+                        "",
+                        "Southbound Tube to Northbound Tube"
+                    ],
+                    "City of New Orleans Spur": [
+                        "",
+                        "Oxford branch"
+                    ]
+                }
+            }
+        },
+		{
+			"name": "Future Oxford, MS Station",
+			"id": 1257
+		},
+        {
+            "name": "Alabama, MS, U.S.E. JCT",
+            "type": "jct",
+            "x": -31663,
+            "z": -4278,
+            "id": 1258,
+            "lines": {
+                "Amtrak": {
+                    "City of New Orleans": [
+                        "",
+                        "Southbound Tube to Northbound Tube"
+                    ],
+                    "City of New Orleans Spur": [
+                        "",
+                        "Alabama, U.S.E. branch"
+                    ]
+                }
+            }
+        },
+		{
+			"name": "Future Alabama, MS, U.S.E. Station",
+			"id": 1259
+		},
+        {
+            "name": "Montgomery JCT",
+            "type": "jct",
+            "x": -31663,
+            "z": -3702,
+            "id": 1260,
+            "lines": {
+                "Amtrak": {
+                    "City of New Orleans": [
+                        "",
+                        "Southbound Tube to Northbound Tube"
+                    ],
+                    "City of New Orleans Spur": [
+                        "",
+                        "Montgomery branch"
+                    ]
+                }
+            }
+        },
+		{
+			"name": "Future Ocala, MS Station",
+			"id": 1261
+		},
+        {
+            "name": "Montgomery, AL",
+            "x": -31321,
+            "z": -3702,
+            "id": 1262,
+            "lines": {
+                "Amtrak": {
+                    "City of New Orleans Spur": [
+                        "",
+                        "Montgomery branch"
+                    ]
+                }
+            }
+        },
+        {
             "name": "New Xenia (Angel JCT)",
             "type": "jct",
             "x": 51757.5,
             "z": -20091.5,
-            "id": 1253,
+            "id": 1263,
             "lines": {
                 "TNIH": {
                     "Azur": [
@@ -21376,7 +21514,7 @@
             "name": "Angel Statue",
             "x": 51757.5,
             "z": -20358.5,
-            "id": 1254,
+            "id": 1264,
             "lines": {
                 "TNIH": {
                     "Azur": [
@@ -23029,7 +23167,7 @@
                             [51757.5, -20091.5],
                             [51757.5, -20483.5]
                         ],
-                        "stations": [1254, 1253]
+                        "stations": [1264, 1263]
                     }
                 }
             },
@@ -26825,7 +26963,8 @@
                             486,
                             487,
                             488,
-                            489
+                            489,
+							1254
                         ]
                     }
                 }
@@ -28481,6 +28620,22 @@
                             [
                                 614,
                                 "Northbound Tube"
+                            ],
+                            [
+                                1255,
+                                "Northbound Tube"
+                            ],
+                            [
+                                1256,
+                                "Northbound Tube"
+                            ],
+                            [
+                                1258,
+                                "Northbound Tube"
+                            ],
+                            [
+                                1260,
+                                "Northbound Tube"
                             ]
                         ]
                     },
@@ -28535,64 +28690,23 @@
                             [
                                 614,
                                 "Southbound Tube"
+                            ],
+                            [
+                                1255,
+                                "Southbound Tube"
+                            ],
+                            [
+                                1256,
+                                "Southbound Tube"
+                            ],
+                            [
+                                1258,
+                                "Southbound Tube"
+                            ],
+                            [
+                                1260,
+                                "Southbound Tube"
                             ]
-                        ]
-                    }
-                }
-            },
-            "Vandalia": {
-                "prefix": "",
-                "code": "VAN",
-                "color": "9999ff",
-                "y": 8,
-                "branches": {
-                    "": {
-                        "vertices": [
-                            [
-                                -31879,
-                                -6822
-                            ],
-                            [
-                                -31657,
-                                -6822
-                            ]
-                        ],
-                        "stations": [
-                            615,
-                            610
-                        ]
-                    }
-                }
-            },
-            "Yartville": {
-                "prefix": "",
-                "code": "YRT",
-                "color": "9999ff",
-                "y": 8,
-                "branches": {
-                    "": {
-                        "vertices": [
-                            [
-                                -31657,
-                                -5928
-                            ],
-                            [
-                                -31992,
-                                -5928
-                            ],
-                            [
-                                -31992,
-                                -5724
-                            ],
-                            [
-                                -31657,
-                                -5724
-                            ]
-                        ],
-                        "stations": [
-                            611,
-                            616,
-                            612
                         ]
                     }
                 }
@@ -29170,7 +29284,19 @@
                     "Canadian branch": {
                         "vertices": [
                             [
-                                -35295,
+                                -35395,
+                                -11476
+                            ],
+                            [
+                                -35395,
+                                -11471
+                            ],
+                            [
+                                -35344,
+                                -11471
+                            ],
+                            [
+                                -35344,
                                 -11476
                             ],
                             [
@@ -29326,13 +29452,73 @@
                     }
                 }
             },
-            "Nullville": {
+            "Canadian Connector": {
                 "prefix": "",
-                "code": "NUL",
-                "color": "9999ff",
+                "code": "CONN",
+                "color": "9999CC",
                 "y": 8,
                 "branches": {
                     "": {
+                        "vertices": [
+                            [
+                                -35395,
+                                -11476
+                            ],
+                            [
+                                -35410,
+                                -11476
+                            ],
+                            [
+                                -35410,
+                                -11488
+                            ],
+                            [
+                                -35445,
+                                -11488
+                            ],
+                            [
+                                -35445,
+                                -11568
+                            ],
+                            [
+                                -35445,
+                                -11488
+                            ],
+                            [
+                                -35835,
+                                -11488
+                            ]
+                        ],
+                        "stations": [
+                            1253,
+							1254
+                        ]
+                    }
+                }
+            },
+            "City of New Orleans Spur": {
+                "prefix": "",
+                "code": "NOLA_spur",
+                "color": "9999ff",
+                "y": 8,
+                "branches": {
+                    "Vandalia branch": {
+                        "vertices": [
+                            [
+                                -31879,
+                                -6822
+                            ],
+                            [
+                                -31657,
+                                -6822
+                            ]
+                        ],
+                        "stations": [
+                            615,
+                            610
+                        ]
+                    },
+					"Nullville branch": {
                         "vertices": [
                             [
                                 -31669,
@@ -29346,6 +29532,76 @@
                         "stations": [
                             661,
                             662
+                        ]
+                    },
+					"Yartville branch": {
+                        "vertices": [
+                            [
+                                -31657,
+                                -5928
+                            ],
+                            [
+                                -31992,
+                                -5928
+                            ],
+                            [
+                                -31992,
+                                -5724
+                            ],
+                            [
+                                -31657,
+                                -5724
+                            ]
+                        ],
+                        "stations": [
+                            611,
+                            616,
+                            612
+                        ]
+                    },
+					"Oxford branch": {
+                        "vertices": [
+                            [
+                                -31657,
+                                -4668
+                            ],
+                            [
+                                -31808,
+                                -4668
+                            ]
+                        ],
+                        "stations": [
+                            1256
+                        ]
+                    },
+					"Alabama, U.S.E. branch": {
+                        "vertices": [
+                            [
+                                -31657,
+                                -4278
+                            ],
+                            [
+                                -31744,
+                                -4278
+                            ]
+                        ],
+                        "stations": [
+                            1258
+                        ]
+                    },
+					"Montgomery branch": {
+                        "vertices": [
+                            [
+                                -31855,
+                                -3702
+                            ],
+                            [
+                                -31321,
+                                -3702
+                            ]
+                        ],
+                        "stations": [
+                            1260, 1262
                         ]
                     }
                 }
