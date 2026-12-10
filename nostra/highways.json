@@ -3757,7 +3757,7 @@
             }
         },
         {
-            "name": "Hokushin-Mombetsu Mine",
+            "name": "Batyushkov Mine",
             "type": "semi4",
             "x": 52339.5,
             "z": -18894,
@@ -3769,7 +3769,8 @@
                         "Main line"
                     ]
                 }
-            }
+            },
+            "Notes": "Ex Hokushin-Mombetsu Mine"
         },
         {
             "name": "Moma",
@@ -21330,7 +21331,6 @@
             "name": "Armenia",
             "x": 16068,
             "z": -7016.5,
-            "lines": {},
             "id": 1251
         },
         {
@@ -21429,8 +21429,10 @@
         },
 		{
 			"name": "Future Oxford, MS Station",
-			"id": 1257
-		},
+			"id": 1257,
+            "x": 0.0,
+            "z": 0.0
+        },
         {
             "name": "Alabama, MS, U.S.E. JCT",
             "type": "jct",
@@ -21452,7 +21454,9 @@
         },
 		{
 			"name": "Future Alabama, MS, U.S.E. Station",
-			"id": 1259
+			"id": 1259,
+            "x": 0.0,
+            "z": 0.0
 		},
         {
             "name": "Montgomery JCT",
@@ -21475,7 +21479,9 @@
         },
 		{
 			"name": "Future Ocala, MS Station",
-			"id": 1261
+			"id": 1261,
+            "x": 0.0,
+            "z": 0.0
 		},
         {
             "name": "Montgomery, AL",
@@ -21501,7 +21507,7 @@
                 "TNIH": {
                     "Azur": [
                         "",
-                        "Main line"
+                        "Angel branch"
                     ],
                     "Far East": [
                         "",
@@ -21519,7 +21525,7 @@
                 "TNIH": {
                     "Azur": [
                         "",
-                        "Main line"
+                        "Angel branch"
                     ]
                 }
             },
@@ -29309,6 +29315,7 @@
                             ]
                         ],
                         "stations": [
+							1253,
                             652,
                             [
                                 644,
@@ -29458,7 +29465,7 @@
                 "color": "9999CC",
                 "y": 8,
                 "branches": {
-                    "": {
+                    "Main line": {
                         "vertices": [
                             [
                                 -35395,
@@ -29473,18 +29480,6 @@
                                 -11488
                             ],
                             [
-                                -35445,
-                                -11488
-                            ],
-                            [
-                                -35445,
-                                -11568
-                            ],
-                            [
-                                -35445,
-                                -11488
-                            ],
-                            [
                                 -35835,
                                 -11488
                             ]
@@ -29493,6 +29488,23 @@
                             1253,
 							1254
                         ]
+                    },
+                    "branch": {
+                        "vertices":[
+                            [
+                                -35445,
+                                -11488
+                            ],
+                            [
+                                -35445,
+                                -11586
+                            ],
+                            [
+                                -34933,
+                                -11586
+                            ]
+                        ],
+                        "stations": []
                     }
                 }
             },
