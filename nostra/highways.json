@@ -10328,16 +10328,16 @@
         {
             "name": "Chicago: Parkway Gardens",
             "x": -31663,
-            "z": -7780,
+            "z": -7739,
             "areas": [
                 [
                     [
                         -31669,
-                        -7781
+                        -7740
                     ],
                     [
-                        -31657,
-                        -7779
+                        -31648,
+                        -7738
                     ]
                 ]
             ],
@@ -10347,6 +10347,10 @@
                     "City of New Orleans": [
                         "",
                         "Southbound Tube to Northbound Tube"
+                    ],
+                    "Cardinal": [
+                        "",
+                        "Main line"
                     ]
                 }
             }
@@ -10813,10 +10817,6 @@
             "id": 636,
             "lines": {
                 "Amtrak": {
-                    "Wolverine": [
-                        "",
-                        "Main line"
-                    ],
                     "Woke": [
                         "",
                         "Main line"
@@ -11107,6 +11107,10 @@
                     "Woke": [
                         "",
                         "Main line"
+                    ],
+                    "Wolverine": [
+                        "",
+                        "Main line"
                     ]
                 }
             }
@@ -11141,9 +11145,9 @@
             }
         },
         {
-            "name": "Montargent JCT",
+            "name": "Montargent North JCT",
             "type": "jct",
-            "x": -30841,
+            "x": -30844,
             "z": -9617,
             "id": 659,
             "lines": {
@@ -21534,6 +21538,169 @@
                 [[51759, -20332], [51749, -20335]],
                 [[51743, -20380], [51752, -20383]]
             ]
+        },
+        {
+            "name": "Daphne, AL JCT",
+            "type": "jct",
+            "x": -31663,
+            "z": -3270,
+            "id": 1265,
+            "lines": {
+                "Amtrak": {
+                    "City of New Orleans": [
+                        "",
+                        "Southbound Tube to Northbound Tube"
+                    ],
+                    "City of New Orleans Spur": [
+                        "",
+                        "Daphne branch"
+                    ]
+                }
+            }
+        },
+		{
+			"name": "Future Daphne, AL Station",
+			"id": 1266,
+            "x": 0.0,
+            "z": 0.0
+        },
+        {
+            "name": "City of New Orleans - Mardi Gras JCT",
+            "type": "jct",
+            "x": -31663,
+            "z": -2967,
+            "id": 1267,
+            "lines": {
+                "Amtrak": {
+                    "City of New Orleans": [
+                        "",
+                        "Southbound Tube to Northbound Tube"
+                    ],
+                    "Mardi Gras": [
+                        "",
+                        "Eastbound Tube to Westbound Tube"
+                    ]
+                }
+            }
+        },
+        {
+            "name": "Woke-Brownsburg JCT",
+            "type": "jct",
+            "x": -31044,
+            "z": -9617,
+            "id": 1268,
+            "lines": {
+                "Amtrak": {
+                    "Woke": [
+                        "",
+                        "Main line"
+                    ],
+                    "Brownsburg": [
+                        "",
+                        ""
+                    ]
+                }
+            }
+        },
+        {
+            "name": "Montargent, Canada Station",
+            "x": -30844,
+            "z": -9345,
+            "id": 1269,
+			"lines": {
+                "Amtrak": {
+                    "Woke": [
+                        "",
+                        "Montargent branch"
+                    ]
+                }
+            }
+        },
+        {
+            "name": "Woke-City of New Orleans JCT",
+            "type": "jct",
+            "x": -31663,
+            "z": -9617,
+            "id": 1270,
+			"lines": {
+                "Amtrak": {
+                    "Woke": [
+                        "",
+                        "Main line"
+                    ]
+                }
+            }
+        },
+        {
+            "name": "Cardinal-Brownsburg JCT",
+            "type": "jct",
+            "x": -31044,
+            "z": -7739,
+            "id": 1271,
+            "lines": {
+                "Amtrak": {
+                    "Cardinal": [
+                        "",
+                        "Main line"
+                    ],
+                    "Brownsburg": [
+                        "",
+                        ""
+                    ]
+                }
+            }
+        },
+        {
+            "name": "Atlantic-Brownsburg JCT",
+            "type": "jct",
+            "x": -31044,
+            "z": -7216,
+            "id": 1272,
+            "lines": {
+                "Amtrak": {
+                    "Atlantic": [
+                        "",
+                        "Westbound Tube to Eastbound Tube"
+                    ],
+                    "Brownsburg": [
+                        "",
+                        ""
+                    ]
+                }
+            }
+        },
+        {
+            "name": "Brownsburg, IN",
+            "x": -31044,
+            "z": -6993,
+            "id": 1273,
+            "lines": {
+                "Amtrak": {
+                    "Brownsburg": [
+                        "",
+                        ""
+                    ]
+                }
+            }
+        },
+        {
+            "name": "Montargent South JCT",
+            "type": "jct",
+            "x": -31044,
+            "z": -9273,
+            "id": 1274,
+			"lines": {
+                "Amtrak": {
+                    "Woke": [
+                        "",
+                        "Montargent branch"
+                    ],
+                    "Brownsburg": [
+                        "",
+                        ""
+                    ]
+                }
+            }
         }
     ],
     "lines": {
@@ -28359,15 +28526,23 @@
                     "Westbound Tube": {
                         "vertices": [
                             [
-                                -33927,
-                                -7215
+                                -34097,
+                                -7222
                             ],
                             [
-                                -33822,
-                                -7215
+                                -34090,
+                                -7222
                             ],
                             [
-                                -33822,
+                                -34090,
+                                -7180
+                            ],
+                            [
+                                -33960,
+                                -7180
+                            ],
+                            [
+                                -33960,
                                 -7222
                             ],
                             [
@@ -28413,6 +28588,10 @@
                                 "Eastbound Tube"
                             ],
                             [
+                                1272,
+                                "Eastbound Tube"
+                            ],
+                            [
                                 590,
                                 "Eastbound Tube"
                             ],
@@ -28452,7 +28631,23 @@
                     "Eastbound Tube": {
                         "vertices": [
                             [
-                                -33927,
+                                -34097,
+                                -7210
+                            ],
+                            [
+                                -34092,
+                                -7210
+                            ],
+                            [
+                                -34092,
+                                -7178
+                            ],
+                            [
+                                -33958,
+                                -7178
+                            ],
+                            [
+                                -33958,
                                 -7210
                             ],
                             [
@@ -28502,6 +28697,10 @@
                                 "Westbound Tube"
                             ],
                             [
+                                1272,
+                                "Westbound Tube"
+                            ],
+                            [
                                 590,
                                 "Westbound Tube"
                             ],
@@ -28541,6 +28740,214 @@
                     }
                 }
             },
+            "City of New Orleans": {
+                "prefix": "",
+                "code": "NOL",
+                "color": "6699ff",
+                "y": 8,
+                "branches": {
+                    "Southbound Tube": {
+                        "vertices": [
+                            [
+                                -31669,
+                                -8132
+                            ],
+                            [
+                                -31669,
+                                -2964
+                            ]
+                        ],
+                        "stations": [
+                            [
+                                606,
+                                "Northbound Tube"
+                            ],
+                            [
+                                607,
+                                "Northbound Tube"
+                            ],
+                            [
+                                608,
+                                "Northbound Tube"
+                            ],
+                            [
+                                609,
+                                "Northbound Tube"
+                            ],
+                            [
+                                589,
+                                "Northbound Tube"
+                            ],
+                            [
+                                610,
+                                "Northbound Tube"
+                            ],
+                            [
+                                611,
+                                "Northbound Tube"
+                            ],
+                            [
+                                612,
+                                "Northbound Tube"
+                            ],
+                            [
+                                613,
+                                "Northbound Tube"
+                            ],
+                            [
+                                614,
+                                "Northbound Tube"
+                            ],
+                            [
+                                1255,
+                                "Northbound Tube"
+                            ],
+                            [
+                                1256,
+                                "Northbound Tube"
+                            ],
+                            [
+                                1258,
+                                "Northbound Tube"
+                            ],
+                            [
+                                1260,
+                                "Northbound Tube"
+                            ],
+                            [
+                                1265,
+                                "Northbound Tube"
+                            ],
+                            [
+                                1267,
+                                "Northbound Tube"
+                            ]
+                        ]
+                    },
+                    "Northbound Tube": {
+                        "vertices": [
+                            [
+                                -31657,
+                                -8132
+                            ],
+                            [
+                                -31657,
+                                -2964
+                            ]
+                        ],
+                        "stations": [
+                            [
+                                606,
+                                "Southbound Tube"
+                            ],
+                            [
+                                607,
+                                "Southbound Tube"
+                            ],
+                            [
+                                608,
+                                "Southbound Tube"
+                            ],
+                            [
+                                609,
+                                "Southbound Tube"
+                            ],
+                            [
+                                589,
+                                "Southbound Tube"
+                            ],
+                            [
+                                610,
+                                "Southbound Tube"
+                            ],
+                            [
+                                611,
+                                "Southbound Tube"
+                            ],
+                            [
+                                612,
+                                "Southbound Tube"
+                            ],
+                            [
+                                613,
+                                "Southbound Tube"
+                            ],
+                            [
+                                614,
+                                "Southbound Tube"
+                            ],
+                            [
+                                1255,
+                                "Southbound Tube"
+                            ],
+                            [
+                                1256,
+                                "Southbound Tube"
+                            ],
+                            [
+                                1258,
+                                "Southbound Tube"
+                            ],
+                            [
+                                1260,
+                                "Southbound Tube"
+                            ],
+                            [
+                                1265,
+                                "Southbound Tube"
+                            ],
+                            [
+                                1267,
+                                "Southbound Tube"
+                            ]
+                        ]
+                    }
+                }
+            },
+            "Mardi Gras": {
+                "prefix": "",
+                "code": "MAR",
+                "color": "6699ff",
+                "y": 8,
+                "branches": {
+                    "Westbound Tube": {
+                        "vertices": [
+                            [
+                                -31669,
+                                -2970
+                            ],
+                            [
+                                -31639,
+                                -2970
+                            ]
+                        ],
+                        "stations": [
+                            [
+                                1267,
+                                "Eastbound Tube"
+                            ]
+                        ]
+                    },
+                    "Eastbound Tube": {
+                        "vertices": [
+                            [
+                                -31669,
+                                -2964
+                            ],
+                            [
+                                -31639,
+                                -2964
+                            ]
+                        ],
+                        "stations": [
+                            [
+                                1267,
+                                "Westbound Tube"
+                            ]
+                        ]
+                    }
+                }
+            },
             "Gotham": {
                 "prefix": "",
                 "code": "GOT",
@@ -28565,154 +28972,6 @@
                         "stations": [
                             605,
                             593
-                        ]
-                    }
-                }
-            },
-            "City of New Orleans": {
-                "prefix": "",
-                "code": "NOL",
-                "color": "6699ff",
-                "y": 8,
-                "branches": {
-                    "Southbound Tube": {
-                        "vertices": [
-                            [
-                                -31669,
-                                -8132
-                            ],
-                            [
-                                -31669,
-                                -3681
-                            ]
-                        ],
-                        "stations": [
-                            [
-                                606,
-                                "Northbound Tube"
-                            ],
-                            [
-                                607,
-                                "Northbound Tube"
-                            ],
-                            [
-                                608,
-                                "Northbound Tube"
-                            ],
-                            [
-                                609,
-                                "Northbound Tube"
-                            ],
-                            [
-                                589,
-                                "Northbound Tube"
-                            ],
-                            [
-                                610,
-                                "Northbound Tube"
-                            ],
-                            [
-                                611,
-                                "Northbound Tube"
-                            ],
-                            [
-                                612,
-                                "Northbound Tube"
-                            ],
-                            [
-                                613,
-                                "Northbound Tube"
-                            ],
-                            [
-                                614,
-                                "Northbound Tube"
-                            ],
-                            [
-                                1255,
-                                "Northbound Tube"
-                            ],
-                            [
-                                1256,
-                                "Northbound Tube"
-                            ],
-                            [
-                                1258,
-                                "Northbound Tube"
-                            ],
-                            [
-                                1260,
-                                "Northbound Tube"
-                            ]
-                        ]
-                    },
-                    "Northbound Tube": {
-                        "vertices": [
-                            [
-                                -31657,
-                                -8132
-                            ],
-                            [
-                                -31657,
-                                -3681
-                            ]
-                        ],
-                        "stations": [
-                            [
-                                606,
-                                "Southbound Tube"
-                            ],
-                            [
-                                607,
-                                "Southbound Tube"
-                            ],
-                            [
-                                608,
-                                "Southbound Tube"
-                            ],
-                            [
-                                609,
-                                "Southbound Tube"
-                            ],
-                            [
-                                589,
-                                "Southbound Tube"
-                            ],
-                            [
-                                610,
-                                "Southbound Tube"
-                            ],
-                            [
-                                611,
-                                "Southbound Tube"
-                            ],
-                            [
-                                612,
-                                "Southbound Tube"
-                            ],
-                            [
-                                613,
-                                "Southbound Tube"
-                            ],
-                            [
-                                614,
-                                "Southbound Tube"
-                            ],
-                            [
-                                1255,
-                                "Southbound Tube"
-                            ],
-                            [
-                                1256,
-                                "Southbound Tube"
-                            ],
-                            [
-                                1258,
-                                "Southbound Tube"
-                            ],
-                            [
-                                1260,
-                                "Southbound Tube"
-                            ]
                         ]
                     }
                 }
@@ -28985,12 +29244,14 @@
                                 -7739
                             ],
                             [
-                                -31391,
+                                -31650,
                                 -7739
                             ]
                         ],
                         "stations": [
-                            628,
+							608,
+							628,
+							1271,
                             629,
                             [
                                 630,
@@ -29081,10 +29342,6 @@
                     "Main line": {
                         "vertices": [
                             [
-                                -28910,
-                                -9617
-                            ],
-                            [
                                 -29720,
                                 -9617
                             ],
@@ -29094,8 +29351,7 @@
                             ]
                         ],
                         "stations": [
-                            636,
-                            637,
+							656,
                             638,
                             [
                                 639,
@@ -29405,7 +29661,7 @@
                                 -9617
                             ],
                             [
-                                -30841,
+                                -31663,
                                 -9617
                             ]
                         ],
@@ -29421,7 +29677,9 @@
                             [
                                 659,
                                 "Montargent branch"
-                            ]
+                            ],
+							1268,
+							1270
                         ]
                     },
                     "White Fish branch": {
@@ -29446,15 +29704,25 @@
                     "Montargent branch": {
                         "vertices": [
                             [
-                                -30841,
-                                -9617
+                                -30844,
+                                -9680
+                            ],
+                            [
+                                -30844,
+                                -9273
+                            ],
+                            [
+                                -31044,
+                                -9273
                             ]
                         ],
                         "stations": [
                             [
                                 659,
                                 "Main line"
-                            ]
+                            ],
+							1269,
+							1274
                         ]
                     }
                 }
@@ -29505,6 +29773,34 @@
                             ]
                         ],
                         "stations": []
+                    }
+                }
+            },
+            "Brownsburg": {
+                "prefix": "",
+                "code": "BRWN",
+                "color": "9999CC",
+                "y": 8,
+                "branches": {
+                    "Main line": {
+                        "vertices": [
+                            [
+                                -31044,
+                                -6993
+                            ],
+                            [
+                                -31044,
+                                -9617
+                            ]
+
+                        ],
+                        "stations": [
+                            1268,
+							1274,
+							1271,
+							1272,
+							1273
+                        ]
                     }
                 }
             },
@@ -29614,6 +29910,21 @@
                         ],
                         "stations": [
                             1260, 1262
+                        ]
+                    },
+					"Daphne branch": {
+                        "vertices": [
+                            [
+                                -31669,
+                                -3270
+                            ],
+                            [
+                                -31569,
+                                -3270
+                            ]
+                        ],
+                        "stations": [
+                            1265
                         ]
                     }
                 }
