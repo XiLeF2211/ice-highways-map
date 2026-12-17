@@ -9964,9 +9964,9 @@
                         "",
                         "Westbound Tube to Eastbound Tube"
                     ],
-                    "Borealis": [
+                    "Kansas City": [
                         "",
-                        "Main line"
+                        ""
                     ]
                 }
             }
@@ -11209,14 +11209,14 @@
         },
         {
             "name": "Kansas City, MO",
-            "x": -33927,
-            "z": -6791,
+            "x": -33926,
+            "z": -6732,
             "id": 657,
             "lines": {
                 "Amtrak": {
-                    "Borealis": [
+                    "Kansas City": [
                         "",
-                        "Main line"
+                        ""
                     ]
                 }
             }
@@ -21992,6 +21992,74 @@
             "z": -15996.0,
             "lines": {},
             "id": 1290
+        },
+        {
+            "name": "Atlantic-Texas Eagle JCT",
+            "type": "jct",
+            "x": -34797,
+            "z": -7216,
+            "id": 1291,
+            "areas": [
+                [
+                    [
+                        -34791,
+                        -7210
+                    ],
+                    [
+                        -34803,
+                        -7222
+                    ]
+                ]
+            ],
+            "lines": {
+                "Amtrak": {
+                    "Atlantic": [
+                        "",
+                        "Westbound Tube to Eastbound Tube"
+                    ],
+                    "Texas Eagle": [
+                        "",
+                        "Northbound Tube to Southbound Tube"
+                    ]
+                }
+            }
+        },
+        {
+            "name": "Waverly JCT",
+            "type": "jct",
+            "x": -34797,
+            "z": -7652,
+            "id": 1292,
+            "lines": {
+                "Amtrak": {
+                    "Texas Eagle": [
+                        "",
+                        "Northbound Tube to Southbound Tube"
+                    ],
+                    "Texas Eagle Spur": [
+                        "",
+                        "Waverly branch"
+                    ],                    
+					"Borealis": [
+                        "",
+                        "Main line"
+                    ]
+                }
+            }
+        },
+        {
+            "name": "Waverly, NE",
+            "x": -34990,
+            "z": -7652,
+            "id": 1293,
+            "lines": {
+                "Amtrak": {
+                    "Texas Eagle Spur": [
+                        "",
+                        "Waverly branch"
+                    ]                    
+                }
+            }
         }
     ],
     "lines": {
@@ -28811,7 +28879,7 @@
                     "Westbound Tube": {
                         "vertices": [
                             [
-                                -34097,
+                                -34803,
                                 -7222
                             ],
                             [
@@ -28916,7 +28984,7 @@
                     "Eastbound Tube": {
                         "vertices": [
                             [
-                                -34097,
+                                -34803,
                                 -7210
                             ],
                             [
@@ -29233,6 +29301,86 @@
                     }
                 }
             },
+            "Texas Eagle": {
+                "prefix": "",
+                "code": "TEX",
+                "color": "6699ff",
+                "y": 8,
+                "branches": {
+                    "Northbound Tube": {
+                        "vertices": [
+                            [
+                                -34791,
+                                -7652
+                            ],
+                            [
+                                -34791,
+                                -7210
+                            ]
+                        ],
+                        "stations": [
+                            [
+                                1291,
+                                "Southbound Tube"
+                            ],
+                            [
+                                1292,
+                                "Southbound Tube"
+                            ]
+                        ]
+                    },
+                    "Southbound Tube": {
+                        "vertices": [
+                            [
+                                -34803,
+                                -7652
+                            ],
+                            [
+                                -34803,
+                                -7210
+                            ]
+                        ],
+                        "stations": [
+                            [
+                                1291,
+                                "Northbound Tube"
+                            ],
+                            [
+                                1292,
+                                "Northbound Tube"
+                            ]
+                        ]
+                    }
+                }
+            },
+            "Kansas City": {
+                "prefix": "",
+                "code": "KCMO",
+                "color": "9999ff",
+                "y": 10,
+                "branches": {
+                    "": {
+                        "vertices": [
+                            [
+                                -33825,
+                                -6715
+                            ],
+                            [
+                                -33926,
+                                -6715
+                            ],
+                            [
+                                -33926,
+                                -7222
+                            ]
+                        ],
+                        "stations": [
+                            590,
+							657
+                        ]
+                    }
+                }
+            },
             "Gotham": {
                 "prefix": "",
                 "code": "GOT",
@@ -29437,6 +29585,30 @@
                     },
                     "Old Borealis": {
                         "vertices": [
+                            [
+                                -34778,
+                                -7652
+                            ],
+                            [
+                                -34778,
+                                -7332
+                            ],
+                            [
+                                -34438,
+                                -7332
+                            ],
+                            [
+                                -34438,
+                                -7315
+                            ],
+                            [
+                                -33927,
+                                -7315
+                            ],
+                            [
+                                -33927,
+                                -6791
+                            ],
                             [
                                 -33927,
                                 -7195
@@ -29699,23 +29871,11 @@
                             ],
                             [
                                 -34778,
-                                -7332
+                                -7652
                             ],
                             [
-                                -34438,
-                                -7332
-                            ],
-                            [
-                                -34438,
-                                -7315
-                            ],
-                            [
-                                -33927,
-                                -7315
-                            ],
-                            [
-                                -33927,
-                                -6791
+                                -34797,
+                                -7652
                             ]
                         ],
                         "stations": [
@@ -30292,6 +30452,30 @@
                         "stations": [
                             677,
                             678
+                        ]
+                    }
+                }
+            },
+            "Texas Eagle Spur": {
+                "prefix": "",
+                "code": "TEX_spur",
+                "color": "9999ff",
+                "y": 8,
+                "branches": {
+                    "Waverly branch": {
+                        "vertices": [
+                            [
+                                -34797,
+                                -7652
+                            ],
+                            [
+                                -34990,
+                                -7652
+                            ]
+                        ],
+                        "stations": [
+                            1292,
+                            1293
                         ]
                     }
                 }
