@@ -21992,6 +21992,48 @@
             "z": -15996.0,
             "lines": {},
             "id": 1290
+        },
+        {
+            "name": "Leningrad",
+            "x": 10152.0,
+            "z": -16172.0,
+            "lines": {
+                "Soviet Union": {
+                    "Leningrad - Yaroslavl": ["", "Main line"]
+                }
+            },
+            "id": 1291,
+            "notes": "Entrance at x=10147, y=64, z=-16252"
+        },
+        {
+            "name": "Yaroslavl Mine",
+            "type": "semi3",
+            "x": 14176.0,
+            "z": -15426.0,
+            "lines": {
+                "Soviet Union": {
+                    "Leningrad - Yaroslavl": ["", "Main line"]
+                }
+            },
+            "id": 1292
+        },
+        {
+            "name": "Velikiye Luki North Elevator",
+            "type": "elev-we",
+            "x": 11039.5,
+            "z": -15430.5,
+            "lines": {
+                "Soviet Union": {
+                    "Leningrad - Yaroslavl": ["", "Main line"]
+                },
+                "Russian Confederation": {
+                    "Velikiye Luki": ["", "Main line"]
+                }
+            },
+            "id": 1293,
+            "areas": [
+                [[11036, -15429], [11043, -15432]]
+            ]
         }
     ],
     "lines": {
@@ -34845,7 +34887,7 @@
                         "vertices": [
                             [
                                 11037.5,
-                                -14912
+                                -15430.5
                             ],
                             [
                                 11037.5,
@@ -34858,8 +34900,44 @@
                         ],
                         "stations": [
                             1013,
-                            1014
+                            1014,
+							1293
                         ]
+                    },
+                    " ": {
+                        "vertices": [
+                            [11041.5, -15430.5],
+                            [11041.5, -15405.5],
+                            [11037.5, -15401.5]
+                        ],
+                        "stations": []
+                    }
+                }
+            }
+        },
+        "Soviet Union": {
+            "Leningrad - Yaroslavl": {
+                "prefix": "",
+                "code": "LE-YA",
+                "color": "aa00db",
+                "y": 7.0,
+                "branches": {
+                    "Main line": {
+                        "vertices": [
+                            [14176, -15426],
+                            [10152, -15426],
+                            [10152, -16208]
+                        ],
+                        "stations": [1291, 1293, 1292]
+                    },
+                    "": {
+                        "vertices": [
+                            [11053, -15426],
+                            [11046.5, -15430.5],
+                            [11032.5, -15430.5],
+                            [11026, -15426]
+                        ],
+                        "stations": []
                     }
                 }
             }
