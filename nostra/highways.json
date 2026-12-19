@@ -9964,9 +9964,9 @@
                         "",
                         "Westbound Tube to Eastbound Tube"
                     ],
-                    "Borealis": [
+                    "Kansas City": [
                         "",
-                        "Main line"
+                        ""
                     ]
                 }
             }
@@ -11209,14 +11209,14 @@
         },
         {
             "name": "Kansas City, MO",
-            "x": -33927,
-            "z": -6791,
+            "x": -33926,
+            "z": -6732,
             "id": 657,
             "lines": {
                 "Amtrak": {
-                    "Borealis": [
+                    "Kansas City": [
                         "",
-                        "Main line"
+                        ""
                     ]
                 }
             }
@@ -21992,6 +21992,74 @@
             "z": -15996.0,
             "lines": {},
             "id": 1290
+        },
+        {
+            "name": "Atlantic-Texas Eagle JCT",
+            "type": "jct",
+            "x": -34797,
+            "z": -7216,
+            "id": 1291,
+            "areas": [
+                [
+                    [
+                        -34791,
+                        -7210
+                    ],
+                    [
+                        -34803,
+                        -7222
+                    ]
+                ]
+            ],
+            "lines": {
+                "Amtrak": {
+                    "Atlantic": [
+                        "",
+                        "Westbound Tube to Eastbound Tube"
+                    ],
+                    "Texas Eagle": [
+                        "",
+                        "Northbound Tube to Southbound Tube"
+                    ]
+                }
+            }
+        },
+        {
+            "name": "Waverly JCT",
+            "type": "jct",
+            "x": -34797,
+            "z": -7652,
+            "id": 1292,
+            "lines": {
+                "Amtrak": {
+                    "Texas Eagle": [
+                        "",
+                        "Northbound Tube to Southbound Tube"
+                    ],
+                    "Texas Eagle Spur": [
+                        "",
+                        "Waverly branch"
+                    ],
+					"Borealis": [
+                        "",
+                        "Main line"
+                    ]
+                }
+            }
+        },
+        {
+            "name": "Waverly, NE",
+            "x": -34990,
+            "z": -7652,
+            "id": 1293,
+            "lines": {
+                "Amtrak": {
+                    "Texas Eagle Spur": [
+                        "",
+                        "Waverly branch"
+                    ]
+                }
+            }
         },
         {
             "name": "Leningrad",
