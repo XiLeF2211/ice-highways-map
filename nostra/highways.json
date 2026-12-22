@@ -22102,6 +22102,30 @@
             "areas": [
                 [[11036, -15429], [11043, -15432]]
             ]
+        },
+        {
+            "name": "Akelia JCT",
+            "type": "jct",
+            "x": 49855.0,
+            "z": -13531.0,
+            "lines": {
+                "TNIH": {
+                    "Sakha Main": ["", "Main line to Twin Peaks branch"]
+                }
+            },
+            "id": 1297
+        },
+        {
+            "name": "Twin Peaks",
+            "x": 49855.0,
+            "z": -12623.5,
+            "lines": {
+                "TNIH": {
+                    "Sakha Main": ["", "Twin Peaks branch"]
+                }
+            },
+            "id": 1298,
+            "notes": "Entrance at X=49860 Y=82 Z=-12607"
         }
     ],
     "lines": {
@@ -23022,6 +23046,7 @@
                         "stations": [
                             113,
                             114,
+							[1297, "Twin Peaks branch"],
                             115,
                             [
                                 116,
@@ -23315,6 +23340,13 @@
                             ],
                             147
                         ]
+                    },
+                    "Twin Peaks branch": {
+                        "vertices": [
+                            [49855, -13531],
+                            [49855, -12618]
+                        ],
+                        "stations": [[1297, "Main line"], 1298]
                     }
                 }
             },
@@ -28970,6 +29002,10 @@
                             ]
                         ],
                         "stations": [
+							[
+                                1291,
+                                "Eastbound Tube"
+                            ],
                             [
                                 590,
                                 "Eastbound Tube"
@@ -29080,6 +29116,10 @@
                         ],
                         "stations": [
                             [
+                                1291,
+                                "Westbound Tube"
+                            ],
+							[
                                 590,
                                 "Westbound Tube"
                             ],
@@ -29946,8 +29986,7 @@
                                 656,
                                 "Sioux Center branch"
                             ],
-                            590,
-                            657
+							1292
                         ]
                     },
                     "Minneapolis branch": {
