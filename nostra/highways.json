@@ -692,7 +692,7 @@
             }
         },
         {
-            "name": "Yakutia West JCT",
+            "name": "Yakutsk West JCT",
             "type": "jct",
             "x": 46130.0,
             "z": -17732.0,
@@ -701,13 +701,13 @@
                 "TNIH": {
                     "Siberia Main": [
                         "",
-                        "Main line to Yakutia Industrial branch"
+                        "Main line to Yakutsk Industrial branch"
                     ]
                 }
             }
         },
         {
-            "name": "Yakutia JCT",
+            "name": "Yakutsk JCT",
             "type": "jct",
             "x": 46360.0,
             "z": -17732.0,
@@ -1251,7 +1251,7 @@
                     ]
                 ]
             ],
-            "name": "Yakutia Industrial",
+            "name": "Yakutsk Industrial",
             "x": 46130.0,
             "z": -17798.0,
             "id": 66,
@@ -1259,10 +1259,10 @@
                 "TNIH": {
                     "Siberia Main": [
                         "",
-                        "Yakutia Industrial branch"
+                        "Yakutsk Industrial branch"
                     ]
                 },
-                "Yakutia Metro": {
+                "Yakutsk Metro": {
                     "Industrial": [
                         "",
                         ""
@@ -2051,7 +2051,7 @@
             }
         },
         {
-            "name": "Yakutia",
+            "name": "Yakutsk",
             "x": 46368,
             "z": -17822,
             "areas": [
@@ -2094,7 +2094,7 @@
                         "Main line"
                     ]
                 },
-                "Yakutia Metro": {
+                "Yakutsk Metro": {
                     "Industrial": [
                         "",
                         ""
@@ -7720,7 +7720,7 @@
             "z": -17791,
             "id": 479,
             "lines": {
-                "Yakutia Metro": {
+                "Yakutsk Metro": {
                     "Industrial": [
                         "",
                         ""
@@ -7734,7 +7734,7 @@
             "z": -17876,
             "id": 480,
             "lines": {
-                "Yakutia Metro": {
+                "Yakutsk Metro": {
                     "Industrial": [
                         "",
                         ""
@@ -7743,12 +7743,12 @@
             }
         },
         {
-            "name": "Yakutia Trial Chamber",
+            "name": "Yakutsk Trial Chamber",
             "x": 46355,
             "z": -17668,
             "id": 481,
             "lines": {
-                "Yakutia Metro": {
+                "Yakutsk Metro": {
                     "Trial Chamber": [
                         "",
                         ""
@@ -7762,7 +7762,7 @@
             "z": -18531,
             "id": 482,
             "lines": {
-                "Yakutia Metro": {
+                "Yakutsk Metro": {
                     "Yusha": [
                         "",
                         ""
@@ -22271,6 +22271,37 @@
             "z": -15996.0,
             "lines": {},
             "id": 1306
+        },
+        {
+            "name": "Amizmiz JCT",
+            "type": "jct",
+            "x": 46352.0,
+            "z": -17328.0,
+            "lines": {
+                "TNIH": {
+                    "Sakha Main": ["", "Main line to Amizmiz branch"]
+                }
+            },
+            "id": 1307
+        },
+        {
+            "name": "Amizmiz",
+            "x": 46128.0,
+            "z": -17328.0,
+            "lines": {
+                "TNIH": {
+                    "Sakha Main": ["", "Amizmiz branch"]
+                }
+            },
+            "id": 1308,
+            "areas": [
+                [[46135, -17330], [46127, -17323]],
+                [[46116, -17326], [46127, -17323]],
+                [[46116, -17326], [46121, -17334]],
+                [[46119, -17336], [46120, -17334]],
+                [[46117, -17336], [46118, -17334]]
+            ],
+            "notes": "Entrance at X=45118 Y=63 Z=-17337"
         }
     ],
     "lines": {
@@ -22393,7 +22424,7 @@
                             33,
                             [
                                 34,
-                                "Yakutia Industrial branch"
+                                "Yakutsk Industrial branch"
                             ],
                             35,
                             [
@@ -22666,7 +22697,7 @@
                             65
                         ]
                     },
-                    "Yakutia Industrial branch": {
+                    "Yakutsk Industrial branch": {
                         "vertices": [
                             [
                                 46130.0,
@@ -23205,6 +23236,7 @@
                                 "Berkakit branch"
                             ],
                             119,
+                            [1307, "Amizmiz branch"],
                             35,
                             120,
                             121,
@@ -23507,6 +23539,13 @@
                             ],
                             149
                         ]
+                    },
+                    "Amizmiz branch": {
+                        "vertices": [
+                            [46352, -17328],
+                            [46128, -17328]
+                        ],
+                        "stations": [1308, [1307, "Main line"]]
                     }
                 }
             },
@@ -27462,7 +27501,7 @@
                 }
             }
         },
-        "Yakutia Metro": {
+        "Yakutsk Metro": {
             "Industrial": {
                 "prefix": "",
                 "code": "Idt",
