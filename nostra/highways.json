@@ -7930,7 +7930,7 @@
             }
         },
         {
-            "name": "America to Trans-Canada HWY JCT",
+            "name": "Winnipeg JCT",
             "type": "jct",
             "x": -35835,
             "z": -11488,
@@ -7940,12 +7940,10 @@
                     "Trans-Canada Rail": [
                         "",
                         ""
-                    ]
-                },
-                "Amtrak": {
-                    "Canadian Connector": [
+                    ],
+					"Winnipeg": [
                         "",
-                        "Main line"
+                        ""
                     ]
                 }
             }
@@ -10017,7 +10015,7 @@
             "name": "Kansas City JCT",
             "type": "jct",
             "x": -33927,
-            "z": -7212.5,
+            "z": -7216,
             "id": 593,
             "lines": {
                 "Amtrak": {
@@ -10767,10 +10765,6 @@
                         "",
                         "Northbound Tube to Southbound Tube"
                     ],
-                    "Borealis": [
-                        "",
-                        "Main line"
-                    ],
                     "Texas Eagle Spur": [
                         "",
                         "Waverly branch"
@@ -11205,17 +11199,27 @@
         {
             "name": "Owls-Minneapolis JCT",
             "type": "jct",
-            "x": -33836,
-            "z": -9416,
+            "x": -33837,
+            "z": -9417,
             "id": 655,
             "lines": {
-                "Amtrak": {
-                    "Borealis": [
-                        "",
-                        "Main line to Minneapolis branch"
-                    ]
+               "Amtrak": {
+                    "Bloomington": ["", "Main line"],
+					"Owls Loop": ["", "Southern branch"]
                 }
-            }
+            },
+            "areas": [
+                [
+                    [
+                        -33838,
+                        -9419
+                    ],
+                    [
+                        -33836,
+                        -9415
+                    ]
+                ]
+            ]
         },
         {
             "name": "Straumheim, MN",
@@ -11224,10 +11228,8 @@
             "id": 656,
             "lines": {
                 "Amtrak": {
-                    "Borealis": [
-                        "",
-                        "Main line to North East Owls branch"
-                    ]
+                    "Bloomington": ["", "Main line"],
+					"Owls Loop": ["", "Northern branch"]
                 }
             }
         },
@@ -11239,10 +11241,8 @@
             "id": 657,
             "lines": {
                 "Amtrak": {
-                    "Borealis": [
-                        "",
-                        "Main line to Canadian branch"
-                    ]
+                    "Borealis": ["", ""],
+					"Owls Loop": ["", "Northern branch"]
                 }
             }
         },
@@ -11253,10 +11253,7 @@
             "id": 658,
             "lines": {
                 "Amtrak": {
-                    "Borealis": [
-                        "",
-                        "Main line"
-                    ]
+                    "Borealis": ["", ""]
                 }
             }
         },
@@ -11268,40 +11265,35 @@
             "id": 659,
             "lines": {
                 "Amtrak": {
-                    "Borealis": [
-                        "",
-                        "Main line to Minneapolis branch"
-                    ]
+                    "Borealis": ["", ""],
+					"Owls Loop": ["", "Southern branch"]
                 }
             }
         },
         {
-            "name": "Arorium JCT",
+            "name": "Orfusville JCT",
             "type": "jct",
             "x": -34803,
             "z": -8891,
             "id": 660,
             "lines": {
                 "Amtrak": {
-                    "Borealis": [
-                        "",
-                        "Main line to Arorium branch"
-                    ]
+                    "Borealis": ["", ""],
+					"Texas Eagle Spur": ["", "Orfusville branch"]
                 }
             }
         },
         {
             "name": "Sioux Center JCT",
             "type": "jct",
-            "x": -34803,
+            "x": -34797,
             "z": -8525,
             "id": 661,
             "lines": {
                 "Amtrak": {
-                    "Borealis": [
-                        "",
-                        "Main line to Sioux Center branch"
-                    ]
+                    "Borealis": ["", ""],
+					"Texas Eagle": ["", "Northbound Tube to Southbound Tube"],
+					"Texas Eagle Spur": ["", "Sioux branch"]
                 }
             }
         },
@@ -11312,10 +11304,7 @@
             "id": 662,
             "lines": {
                 "Amtrak": {
-                    "Borealis": [
-                        "",
-                        "Minneapolis branch"
-                    ]
+                    "Owls Loop": ["", "Southern branch"]
                 }
             }
         },
@@ -11326,10 +11315,7 @@
             "id": 663,
             "lines": {
                 "Amtrak": {
-                    "Borealis": [
-                        "",
-                        "Sioux Center branch"
-                    ]
+					"Texas Eagle Spur": ["", "Sioux branch"]
                 }
             }
         },
@@ -11341,42 +11327,33 @@
             "id": 664,
             "lines": {
                 "Amtrak": {
-                    "Borealis": [
-                        "",
-                        "Canadian branch"
-                    ],
-                    "Canadian Connector": [
-                        "",
-                        "Main line"
-                    ]
+                    "Borealis": ["", ""]
                 }
             }
         },
         {
-            "name": "Chillville, Canada",
-            "x": -35295,
-            "z": -11476,
+            "name": "America-Canada JCT",
+			"type": "jct",
+            "x": -35445,
+            "z": -11488,
             "id": 665,
             "lines": {
                 "Amtrak": {
-                    "Borealis": [
-                        "",
-                        "Canadian branch"
-                    ]
-                }
+                    "Borealis": ["", ""]
+                },
+				"Canarail": {
+					"Winnipeg": ["", ""]
+				}
             }
         },
         {
-            "name": "North East Owls, MN",
+            "name": "WolfHaven, MN",
             "x": -33535,
-            "z": -10742,
+            "z": -10741,
             "id": 666,
             "lines": {
                 "Amtrak": {
-                    "Borealis": [
-                        "",
-                        "North East Owls branch"
-                    ]
+                    "Bloomington": ["", "Main line"]
                 }
             }
         },
@@ -22302,6 +22279,78 @@
                 [[46117, -17336], [46118, -17334]]
             ],
             "notes": "Entrance at X=45118 Y=63 Z=-17337"
+        },
+        {
+            "name": "MSP-Bloomington JCT",
+            "type": "jct",
+            "x": -33768,
+            "z": -9417,
+            "id": 1309,
+            "lines": {
+                "Amtrak": {
+                    "Owls Loop": ["", "Southern branch"],
+					"Bloomington": ["", "Main line"]
+                }
+            },
+            "areas": [
+                [
+                    [
+                        -33769,
+                        -9419
+                    ],
+                    [
+                        -33767,
+                        -9415
+                    ]
+                ]
+            ]
+        },
+        {
+            "name": "Bloomington, MN",
+            "x": -33768,
+            "z": -9064,
+            "id": 1310,
+            "lines": {
+                "Amtrak": {
+					"Bloomington": ["", "Main line"]
+                }
+            }
+        },
+        {
+            "name": "Des Moines JCT",
+			"type": "jct",
+            "x": -33528,
+            "z": -7855,
+            "id": 1311,
+            "lines": {
+                "Amtrak": {
+					"Bloomington": ["", "Main line to Iowa branch"]
+                }
+            }
+        },
+        {
+            "name": "Iowa City, IA",
+            "x": -32818,
+            "z": -7855,
+            "id": 1312,
+            "lines": {
+                "Amtrak": {
+					"Bloomington": ["", "Iowa branch"]
+                }
+            }
+        },
+        {
+            "name": "Atlantic-Bloomington JCT",
+			"type": "jct",
+            "x": -33528,
+            "z": -7216,
+            "id": 1313,
+            "lines": {
+                "Amtrak": {
+					"Bloomington": ["", "Main line"],
+                    "Atlantic": ["", "Westbound Tube to Eastbound Tube"]
+                }
+            }
         }
     ],
     "lines": {
@@ -28105,6 +28154,38 @@
                         ]
                     }
                 }
+            },
+            "Winnipeg": {
+                "prefix": "",
+                "code": "Winn",
+                "color": "FF0000",
+                "y": 80,
+                "branches": {
+                    "": {
+                        "vertices": [
+                            [
+                                -35835,
+                                -11488
+                            ],
+                            [
+                                -35445,
+                                -11488
+                            ],
+                            [
+                                -35445,
+                                -11586
+                            ],
+                            [
+                                -34933,
+                                -11586
+                            ]
+                        ],
+                        "stations": [
+                            494,
+							665
+                        ]
+                    }
+                }
             }
         },
         "Lanfang Railway": {
@@ -29209,6 +29290,10 @@
                                 593,
                                 "Eastbound Tube"
                             ],
+							[
+								1313,
+								"Eastbound Tube"
+							],
                             [
                                 594,
                                 "Eastbound Tube"
@@ -29322,6 +29407,10 @@
                                 593,
                                 "Westbound Tube"
                             ],
+							[
+								1313,
+								"Westbound Tube"
+							],
                             [
                                 594,
                                 "Westbound Tube"
@@ -29592,7 +29681,7 @@
                         "vertices": [
                             [
                                 -34791,
-                                -7652
+                                -8526
                             ],
                             [
                                 -34791,
@@ -29607,14 +29696,18 @@
                             [
                                 627,
                                 "Southbound Tube"
-                            ]
+                            ],
+							[
+								661,
+								"Southbound Tube"
+							]
                         ]
                     },
                     "Southbound Tube": {
                         "vertices": [
                             [
                                 -34803,
-                                -7652
+                                -8526
                             ],
                             [
                                 -34803,
@@ -29629,7 +29722,11 @@
                             [
                                 627,
                                 "Northbound Tube"
-                            ]
+                            ],
+							[
+								661,
+								"Northbound Tube"
+							]
                         ]
                     }
                 }
@@ -29883,20 +29980,12 @@
                                 -7315
                             ],
                             [
-                                -33927,
+                                -33926,
                                 -7315
                             ],
                             [
-                                -33927,
-                                -6791
-                            ],
-                            [
-                                -33927,
-                                -7195
-                            ],
-                            [
-                                -33188,
-                                -7195
+                                -33926,
+                                -7222
                             ]
                         ],
                         "stations": []
@@ -30128,225 +30217,150 @@
                 "color": "9999ff",
                 "y": 8,
                 "branches": {
+                    "": {
+                        "vertices": [
+                            [
+                                -35445,
+                                -11488
+                            ],
+                            [
+                                -35410,
+                                -11488
+                            ],
+                            [
+                                -35410,
+                                -11476
+                            ],
+                            [
+                                -35344,
+                                -11476
+                            ],
+                            [
+                                -34803,
+                                -11476
+                            ],
+                            [
+                                -34803,
+                                -8525
+                            ]
+                        ],
+                        "stations": [
+							665, 664, 657, 658, 659, 660, 661
+                        ]
+                    }
+                }
+            },
+            "Owls Loop": {
+                "prefix": "",
+                "code": "OWLS",
+                "color": "9999CC",
+                "y": 8,
+                "branches": {
+                    "Northern branch": {
+                        "vertices": [
+                            [
+                                -34803,
+                                -9972
+                            ],
+							[
+                                -33836,
+                                -9972
+							]
+                        ],
+                        "stations": [
+							657, 656
+                        ]
+                    },
+                    "Southern branch": {
+                        "vertices": [
+                            [
+                                -34803,
+                                -9416
+                            ],
+							[
+                                -33559,
+                                -9416
+							]
+                        ],
+                        "stations": [
+							657, 656, 655
+                        ]
+                    }
+                }
+            },
+            "Bloomington": {
+                "prefix": "",
+                "code": "BLOOM",
+                "color": "9999ff",
+                "y": 8,
+                "branches": {
                     "Main line": {
                         "vertices": [
                             [
-                                -33836,
-                                -9416
+                                -33535,
+                                -10741
                             ],
-                            [
-                                -33836,
-                                -9972
-                            ],
-                            [
-                                -34803,
-                                -9972
-                            ],
-                            [
-                                -34803,
-                                -8486
-                            ],
-                            [
-                                -34778,
-                                -8486
-                            ],
-                            [
-                                -34778,
-                                -7652
-                            ],
-                            [
-                                -34797,
-                                -7652
-                            ]
-                        ],
-                        "stations": [
-                            [
-                                655,
-                                "Minneapolis branch"
-                            ],
-                            [
-                                656,
-                                "North East Owls branch"
-                            ],
-                            [
-                                657,
-                                "Canadian branch"
-                            ],
-                            658,
-                            [
-                                659,
-                                "Minneapolis branch"
-                            ],
-                            [
-                                660,
-                                "Arorium branch"
-                            ],
-                            [
-                                661,
-                                "Sioux Center branch"
-                            ],
-                            627
-                        ]
-                    },
-                    "Minneapolis branch": {
-                        "vertices": [
-                            [
-                                -34803,
-                                -9416
-                            ],
-                            [
-                                -33559,
-                                -9416
-                            ]
-                        ],
-                        "stations": [
-                            [
-                                659,
-                                "Main line"
-                            ],
-                            [
-                                655,
-                                "Main line"
-                            ],
-                            662
-                        ]
-                    },
-                    "Sioux Center branch": {
-                        "vertices": [
-                            [
-                                -34676,
-                                -8525
-                            ],
-                            [
-                                -34803,
-                                -8525
-                            ]
-                        ],
-                        "stations": [
-                            [
-                                661,
-                                "Main line"
-                            ],
-                            663
-                        ]
-                    },
-                    "Arorium branch": {
-                        "vertices": [
-                            [
-                                -36095,
-                                -8855
-                            ],
-                            [
-                                -35722,
-                                -8855
-                            ],
-                            [
-                                -35722,
-                                -8891
-                            ],
-                            [
-                                -35221,
-                                -8891
-                            ],
-                            [
-                                -35221,
-                                -8930
-                            ],
-                            [
-                                -35221,
-                                -8891
-                            ],
-                            [
-                                -34803,
-                                -8891
-                            ]
-                        ],
-                        "stations": [
-                            [
-                                660,
-                                "Main line"
-                            ]
-                        ]
-                    },
-                    "Canadian branch": {
-                        "vertices": [
-                            [
-                                -35395,
-                                -11476
-                            ],
-                            [
-                                -35395,
-                                -11471
-                            ],
-                            [
-                                -35344,
-                                -11471
-                            ],
-                            [
-                                -35344,
-                                -11476
-                            ],
-                            [
-                                -34803,
-                                -11476
-                            ],
-                            [
-                                -34803,
-                                -9972
-                            ]
-                        ],
-                        "stations": [
-                            664,
-                            665,
-                            [
-                                657,
-                                "Main line"
-                            ]
-                        ]
-                    },
-                    "North East Owls branch": {
-                        "vertices": [
-                            [
-                                -33836,
-                                -9972
-                            ],
-                            [
-                                -33836,
-                                -10383
-                            ],
-                            [
-                                -33820,
-                                -10383
-                            ],
-                            [
-                                -33820,
-                                -10407
-                            ],
-                            [
-                                -33774,
-                                -10407
-                            ],
-                            [
-                                -33774,
-                                -10510
-                            ],
-                            [
+							[
                                 -33535,
                                 -10510
-                            ],
-                            [
-                                -33535,
-                                -10742
-                            ]
+							],
+							[
+                                -33744,
+                                -10510
+							],
+							[
+                                -33744,
+                                -10407
+							],
+							[
+                                -33820,
+                                -10407
+							],
+							[
+                                -33820,
+                                -10383
+							],
+							[
+                                -33837,
+                                -10383
+							],
+							[
+                                -33837,
+                                -9418
+							],
+							[
+                                -33768,
+                                -9418
+							],
+							[
+                                -33768,
+                                -7855
+							],
+							[
+                                -33528,
+                                -7855
+							],
+							[
+                                -33528,
+                                -7855
+							],
+							[
+                                -33528,
+                                -7210
+							]
                         ],
                         "stations": [
-                            [
-                                656,
-                                "Main line"
-                            ],
-                            666
+							666, 656, 655, 1309, 1310, [1311, "Iowa branch"], 1313
                         ]
-                    }
+                    },
+					"Iowa branch": {
+						"vertices": [
+                            [-33528, -7855], [-32818, -7855]
+                        ],
+                        "stations": [
+							[1311, "Main line"], 1312
+                        ]
+					}
                 }
             },
             "Columbia": {
@@ -30450,55 +30464,6 @@
                             677,
                             678
                         ]
-                    }
-                }
-            },
-            "Canadian Connector": {
-                "prefix": "",
-                "code": "CONN",
-                "color": "9999CC",
-                "y": 8,
-                "branches": {
-                    "Main line": {
-                        "vertices": [
-                            [
-                                -35395,
-                                -11476
-                            ],
-                            [
-                                -35410,
-                                -11476
-                            ],
-                            [
-                                -35410,
-                                -11488
-                            ],
-                            [
-                                -35835,
-                                -11488
-                            ]
-                        ],
-                        "stations": [
-                            664,
-                            494
-                        ]
-                    },
-                    "branch": {
-                        "vertices": [
-                            [
-                                -35445,
-                                -11488
-                            ],
-                            [
-                                -35445,
-                                -11586
-                            ],
-                            [
-                                -34933,
-                                -11586
-                            ]
-                        ],
-                        "stations": []
                     }
                 }
             },
@@ -30757,6 +30722,36 @@
                             627,
                             685
                         ]
+                    },
+                    "Sioux branch": {
+                        "vertices": [
+                            [
+                                -34803,
+                                -8525
+                            ],
+                            [
+                                -34676,
+                                -8525
+                            ]
+                        ],
+                        "stations": [661, 663]
+                    },
+                    "Orfusville branch": {
+                        "vertices": [
+                            [
+                                -34803,
+                                -8891
+                            ],
+                            [
+                                -35221,
+                                -8891
+                            ],
+                            [
+                                -35221,
+                                -8930
+                            ]
+                        ],
+                        "stations": [660]
                     }
                 }
             }
